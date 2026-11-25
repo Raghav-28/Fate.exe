@@ -25,6 +25,7 @@ export function DeckStage({
   cards,
   current,
   pickedCount,
+  revealedIds,
   onReady,
   onChoose,
   onMeaning,
@@ -34,6 +35,7 @@ export function DeckStage({
   cards: TarotCard[]
   current: TarotCard | null
   pickedCount: number
+  revealedIds: string[]
   onReady: () => void
   onChoose: (id: string) => void
   onMeaning: () => void
@@ -171,8 +173,8 @@ export function DeckStage({
           src={current.image}
           alt=""
           initial={{ opacity: 0, scale: 1.04 }}
-          animate={{ opacity: phase === 'travel' ? 0.06 : 0.26, scale: 1.16 }}
-          transition={{ duration: reduced ? 0.2 : 0.8 }}
+          animate={{ opacity: phase === 'travel' ? 0 : 0.26, scale: 1.16 }}
+          transition={{ duration: reduced ? 0.2 : 0.8, delay: reduced ? 0 : 0.15 }}
         />
       )}
 
@@ -194,6 +196,7 @@ export function DeckStage({
                 entered={entered}
                 focused={focused}
                 dimmed={focusing && !focused}
+                revealedIds={revealedIds}
                 focus={focus}
                 reduced={reduced}
                 faster={faster}
@@ -294,6 +297,7 @@ function FlyingCard({
   entered,
   focused,
   dimmed,
+  revealedIds,
   focus,
   reduced,
   faster,
@@ -311,6 +315,7 @@ function FlyingCard({
   entered: boolean
   focused: boolean
   dimmed: boolean
+  revealedIds: string[]
   focus: { x: number; y: number; scale: number; bottom: number } | null
   reduced: boolean
   faster: boolean
@@ -324,6 +329,7 @@ function FlyingCard({
   const target = focused && focus
     ? { x: focus.x, y: focus.y, scale: focus.scale, rotate: 0, opacity: 1 }
     : { x: slot.x, y: slot.y, scale: 1, rotate: 0, opacity: dimmed ? 0.16 : 1 }
+  const revealed = revealedIds.includes(card.id) || (focused && phase !== 'travel')
 
   const introAnimate = reduced
     ? { x: introCard.slot.x, y: introCard.slot.y, rotate: 0, scale: 1, opacity: 1 }
@@ -372,17 +378,13 @@ function FlyingCard({
             }
       }
     >
-      <motion.div
-        className="card-turn"
-        animate={{ rotateY: focused && phase === 'turn' && !reduced ? [0, 74, 0] : 0 }}
-        transition={{ duration: faster ? 0.55 : 0.85, ease: [0.22, 1, 0.36, 1] }}
-      >
+      <div className="card-turn">
         <button
           type="button"
           className="card-hit"
           disabled={!interactive}
           aria-hidden={dimmed}
-          aria-label={`${card.name}. Choose this card. ${index + 1} of ${total}.`}
+          aria-label={revealed ? `${card.name}. Revealed card.` : `Face-down card. Choose this card. ${index + 1} of ${total}.`}
           onClick={() => onChoose(card.id)}
           onMouseMove={onMove}
           onMouseLeave={() => setTilt({ x: 0, y: 0, lift: 0 })}
@@ -393,10 +395,20 @@ function FlyingCard({
           }}
         >
           <span className="card-float" style={{ animationDelay: `${index * 0.35}s` }}>
-            <img src={card.image} alt="" draggable={false} />
+            <span
+              className={cn('card-flipper', revealed && 'is-revealed')}
+              style={{ transitionDuration: reduced ? '0ms' : faster ? '0.52s' : '0.8s' }}
+            >
+              <span className="card-face card-face-back">
+                <img src="/cards/card-back.svg" alt="" draggable={false} />
+              </span>
+              <span className="card-face card-face-front">
+                <img src={card.image} alt="" draggable={false} />
+              </span>
+            </span>
           </span>
         </button>
-      </motion.div>
+      </div>
     </motion.div>
   )
 }

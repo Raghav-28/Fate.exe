@@ -45,6 +45,7 @@ export default function App() {
               cards={reading.available}
               current={reading.current}
               pickedCount={reading.pickedCount}
+              revealedIds={reading.pickedIds}
               onReady={reading.deckReady}
               onChoose={reading.choose}
               onMeaning={reading.showMeaning}
