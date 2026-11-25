@@ -19,9 +19,9 @@ export function WelcomeScene({ onBegin }: { onBegin: () => void }) {
       }}
     >
       <div className="silhouettes" aria-hidden="true">
-        <img src="/cards/the-high-priestess.jpg" alt="" className="sil sil-a" />
-        <img src="/cards/wheel-of-fortune.jpg" alt="" className="sil sil-b" />
-        <img src="/cards/the-hermit.jpg" alt="" className="sil sil-c" />
+        <img src="/cards/card-back.svg" alt="" className="sil sil-a" />
+        <img src="/cards/card-back.svg" alt="" className="sil sil-b" />
+        <img src="/cards/card-back.svg" alt="" className="sil sil-c" />
       </div>
       <svg className="ring" viewBox="0 0 100 100" aria-hidden="true">
         <circle cx="50" cy="50" r="48.5" />

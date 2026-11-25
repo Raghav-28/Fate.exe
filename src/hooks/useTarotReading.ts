@@ -105,6 +105,7 @@ export function useTarotReading() {
     current,
     palette,
     story,
+    pickedIds,
     pickedCount: pickedIds.length,
     begin,
     deckReady,
