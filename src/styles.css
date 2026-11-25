@@ -312,11 +312,37 @@ img { max-width: 100%; }
 .card-turn,
 .card-hit,
 .card-float,
+.card-flipper,
 .card-hit img {
   width: 100%;
   height: 100%;
   display: block;
 }
+
+.card-turn,
+.card-hit,
+.card-float,
+.card-flipper {
+  transform-style: preserve-3d;
+}
+
+.card-flipper {
+  position: relative;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-flipper.is-revealed { transform: rotateY(180deg); }
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-face img { width: 100%; height: 100%; object-fit: cover; }
+.card-face-front { transform: rotateY(180deg); }
 
 .card-hit {
   padding: 0;
@@ -636,5 +662,5 @@ img { max-width: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
   .fog, .ring, .sil, .card-float, .deck.is-settling .card-hit { animation: none !important; }
-  .veil, .world, .deck-header { transition: none; }
+  .veil, .world, .deck-header, .card-flipper { transition: none; }
 }
