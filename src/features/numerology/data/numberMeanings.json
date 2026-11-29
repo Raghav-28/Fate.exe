@@ -1,0 +1,101 @@
+{
+  "1": {
+    "id": "1",
+    "title": "One",
+    "planet": "Sun",
+    "shortDescription": "Often linked with initiative, identity, and self-direction.",
+    "fullDescription": "In many numerology traditions, 1 is associated with beginnings, individuality, and the impulse to take initiative. In a Lo Shu grid, its presence can be read as a theme of self-expression or leadership energy, while its absence can invite reflection on confidence and agency.",
+    "strengthThemes": ["Initiative", "Independence", "Self-expression"],
+    "reflectionThemes": ["Confidence", "Agency", "Taking the first step"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "2": {
+    "id": "2",
+    "title": "Two",
+    "planet": "Moon",
+    "shortDescription": "Often linked with sensitivity, cooperation, and balance.",
+    "fullDescription": "Two is commonly associated with partnership, intuition in relationships, and the ability to sense what is needed around you. It can suggest receptivity and diplomacy, or invite attention to boundaries and self-trust.",
+    "strengthThemes": ["Cooperation", "Sensitivity", "Diplomacy"],
+    "reflectionThemes": ["Boundaries", "Self-trust", "Balance in relationships"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "3": {
+    "id": "3",
+    "title": "Three",
+    "planet": "Jupiter",
+    "shortDescription": "Often linked with expression, creativity, and optimism.",
+    "fullDescription": "Three is frequently associated with communication, imagination, and the desire to give ideas a voice. Its themes can point to creative expression, play, or the need to be heard clearly.",
+    "strengthThemes": ["Creativity", "Communication", "Optimism"],
+    "reflectionThemes": ["Focus", "Clear expression", "Following through on ideas"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "4": {
+    "id": "4",
+    "title": "Four",
+    "planet": "Rahu",
+    "shortDescription": "Often linked with order, discipline, and practical foundations.",
+    "fullDescription": "Four is commonly associated with structure, method, and building something steady over time. It can reflect patience with process, or invite care around rigidity and routine.",
+    "strengthThemes": ["Structure", "Discipline", "Reliability"],
+    "reflectionThemes": ["Flexibility", "Planning", "Sustainable routines"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "5": {
+    "id": "5",
+    "title": "Five",
+    "planet": "Mercury",
+    "shortDescription": "Often linked with change, freedom, and adaptability.",
+    "fullDescription": "Five is frequently associated with movement, curiosity, and learning through experience. It can suggest versatility and resourcefulness, or a need for grounding amid change.",
+    "strengthThemes": ["Adaptability", "Curiosity", "Freedom"],
+    "reflectionThemes": ["Grounding", "Balance", "Choosing change intentionally"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "6": {
+    "id": "6",
+    "title": "Six",
+    "planet": "Venus",
+    "shortDescription": "Often linked with care, responsibility, and harmony.",
+    "fullDescription": "Six is commonly associated with nurturing, responsibility, and creating supportive environments. It can point to care for others and aesthetic sensitivity, while also inviting attention to over-giving.",
+    "strengthThemes": ["Care", "Responsibility", "Harmony"],
+    "reflectionThemes": ["Healthy boundaries", "Self-care", "Support without over-carrying"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "7": {
+    "id": "7",
+    "title": "Seven",
+    "planet": "Ketu",
+    "shortDescription": "Often linked with reflection, analysis, and inner searching.",
+    "fullDescription": "Seven is frequently associated with introspection, study, and the desire to understand beneath the surface. It can suggest thoughtful depth, or invite balance between solitude and connection.",
+    "strengthThemes": ["Insight", "Analysis", "Reflection"],
+    "reflectionThemes": ["Trust", "Connection", "Sharing inner findings"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "8": {
+    "id": "8",
+    "title": "Eight",
+    "planet": "Saturn",
+    "shortDescription": "Often linked with strength, ambition, and material stewardship.",
+    "fullDescription": "Eight is commonly associated with authority, endurance, and the practical management of resources. In Fate.exe it is framed as a theme of stewardship and effort, not a guarantee of wealth or status.",
+    "strengthThemes": ["Resilience", "Stewardship", "Practical ambition"],
+    "reflectionThemes": ["Balance", "Ethical power", "Rest alongside effort"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  },
+  "9": {
+    "id": "9",
+    "title": "Nine",
+    "planet": "Mars",
+    "shortDescription": "Often linked with compassion, completion, and broad perspective.",
+    "fullDescription": "Nine is frequently associated with humanitarian concern, emotional breadth, and seeing the larger picture. It can suggest idealism and generosity, while inviting grounded boundaries and closure.",
+    "strengthThemes": ["Compassion", "Perspective", "Idealism"],
+    "reflectionThemes": ["Boundaries", "Closure", "Grounded action"],
+    "tradition": "Common numerology / Lo Shu theme",
+    "sourceNotes": "Original Fate.exe summary based on common numerology themes; not a scientific claim."
+  }
+}

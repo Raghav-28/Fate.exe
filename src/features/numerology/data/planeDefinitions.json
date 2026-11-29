@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mental-plane",
+    "name": "Mental Plane",
+    "numbers": [4, 9, 2],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Top row 4-9-2 is commonly described as the mental/thought plane across Lo Shu references; wording here is original and reflective.",
+    "interpretation": {
+      "complete": "This line is often associated with clear thinking, memory, planning, and the ability to process ideas with structure.",
+      "partial": "Some mental-plane qualities may feel accessible, while others may benefit from deliberate practice or support.",
+      "empty": "This line is traditionally seen as an invitation to build mental clarity through reflection, learning, and intentional planning."
+    }
+  },
+  {
+    "id": "emotional-plane",
+    "name": "Emotional Plane",
+    "numbers": [3, 5, 7],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Middle row 3-5-7 is commonly linked with emotion, intuition, and sensitivity; wording is original.",
+    "interpretation": {
+      "complete": "This line is often associated with emotional awareness, intuition, and a natural sensitivity to people and atmosphere.",
+      "partial": "You may relate to some emotional-plane themes strongly while developing others through experience and self-care.",
+      "empty": "This line can be read as a reminder to check in with feelings, intuition, and emotional balance rather than ignoring them."
+    }
+  },
+  {
+    "id": "practical-plane",
+    "name": "Practical Plane",
+    "numbers": [8, 1, 6],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Bottom row 8-1-6 is commonly described as the practical/material plane; wording is original.",
+    "interpretation": {
+      "complete": "This line is often associated with practicality, grounded action, and comfort working with real-world responsibilities.",
+      "partial": "Practical strengths may show up in some areas, with room to build consistency in others.",
+      "empty": "This line may suggest paying extra attention to routines, resources, and practical follow-through."
+    }
+  },
+  {
+    "id": "thought-plane",
+    "name": "Thought Plane",
+    "numbers": [4, 3, 8],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "First column 4-3-8 is commonly called the thought/idea plane; wording is original.",
+    "interpretation": {
+      "complete": "This line is traditionally associated with generating ideas, imagining possibilities, and thinking in an orderly way.",
+      "partial": "You may find ideas come easily in some contexts, while structure helps in others.",
+      "empty": "This line can be a prompt to give ideas time, space, and structure before dismissing them."
+    }
+  },
+  {
+    "id": "will-plane",
+    "name": "Will Plane",
+    "numbers": [9, 5, 1],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Middle column 9-5-1 is commonly linked to will, determination, and persistence; wording is original.",
+    "interpretation": {
+      "complete": "This line is often associated with resolve, persistence, and the ability to stay with a goal through change.",
+      "partial": "Determination may appear in some situations, with opportunities to strengthen follow-through in others.",
+      "empty": "This line may invite you to build confidence through small commitments and steady action."
+    }
+  },
+  {
+    "id": "action-plane",
+    "name": "Action Plane",
+    "numbers": [2, 7, 6],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Last column 2-7-6 is commonly described as the action/activity plane; wording is original.",
+    "interpretation": {
+      "complete": "This line is traditionally associated with translating intention into action and staying responsive in motion.",
+      "partial": "You may act decisively in some areas while preferring patience or support in others.",
+      "empty": "This line can suggest exploring ways to move from intention to action at a pace that feels sustainable."
+    }
+  },
+  {
+    "id": "raj-yog",
+    "name": "Raj Yog",
+    "numbers": [4, 5, 6],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Diagonal 4-5-6 is often called Raj Yog/Raj Yoga in popular Lo Shu sources; Fate.exe presents it as a reflective theme, not a guarantee of success.",
+    "interpretation": {
+      "complete": "This diagonal is traditionally associated with balance between discipline, decision, and practical movement. In Fate.exe it is framed as a supportive theme, not a promise of status or wealth.",
+      "partial": "Some elements of this diagonal may feel present, suggesting potential that can be developed with intention.",
+      "empty": "An empty diagonal does not indicate lack of potential; it can simply highlight areas where balance and support may be cultivated."
+    }
+  },
+  {
+    "id": "silver-yog",
+    "name": "Silver Yog",
+    "numbers": [2, 5, 8],
+    "tradition": "Common Lo Shu line interpretation",
+    "sourceNotes": "Diagonal 2-5-8 is often called Silver Yog in popular Lo Shu sources; Fate.exe treats it as a reflective prosperity/balance theme, not a financial prediction.",
+    "interpretation": {
+      "complete": "This diagonal is traditionally associated with practical balance and material steadiness. Fate.exe treats it as a reflective theme, not a financial prediction.",
+      "partial": "Parts of this theme may be present, pointing to areas where steadiness and care can grow over time.",
+      "empty": "An empty diagonal is not a financial verdict; it can be read as an invitation to build practical confidence and support."
+    }
+  }
+]
