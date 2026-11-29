@@ -2,14 +2,17 @@ import { motion, useReducedMotion } from 'motion/react'
 import { useState } from 'react'
 import { readingShareText } from '../lib/reading'
 import type { TarotCard } from '../types'
+import { HistoryNote } from './HistoryNote'
 
 export function FarewellScene({
   cards,
   story,
+  history,
   onRestart,
 }: {
   cards: TarotCard[]
   story: string
+  history: string[]
   onRestart: () => void
 }) {
   const reduced = useReducedMotion() ?? false
@@ -90,6 +93,7 @@ export function FarewellScene({
             {shareLabel}
           </button>
         </motion.div>
+        <HistoryNote names={history} />
         <p className="farewell-note">For entertainment & reflection.</p>
       </div>
     </motion.section>

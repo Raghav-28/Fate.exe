@@ -1,11 +1,12 @@
 import { motion, useReducedMotion } from 'motion/react'
+import { HistoryNote } from './HistoryNote'
 
 const fade = {
   hidden: { opacity: 0, y: 14, filter: 'blur(6px)' },
   show: { opacity: 1, y: 0, filter: 'blur(0px)' },
 }
 
-export function WelcomeScene({ onBegin }: { onBegin: () => void }) {
+export function WelcomeScene({ onBegin, history }: { onBegin: () => void; history: string[] }) {
   const reduced = useReducedMotion() ?? false
   const step = reduced ? 0.05 : 0.45
 
@@ -57,6 +58,7 @@ export function WelcomeScene({ onBegin }: { onBegin: () => void }) {
         >
           Begin reading
         </motion.button>
+        <HistoryNote names={history} />
       </div>
     </motion.section>
   )

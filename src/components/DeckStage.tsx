@@ -83,7 +83,8 @@ export function DeckStage({
 
   useEffect(() => {
     if (!frozen || entered) return
-    const lastDelay = reduced ? 0 : (cards.length - 1) * 0.07
+    const stagger = reduced ? 0 : Math.min(0.07, 0.84 / Math.max(1, cards.length - 1))
+    const lastDelay = (cards.length - 1) * stagger
     const duration = reduced ? 0.4 : 2.25
     const timer = window.setTimeout(() => {
       setEntered(true)
@@ -347,6 +348,7 @@ function FlyingCard({
     zIndex: focused ? 5 : 2,
     transformOrigin: 'top left',
   } satisfies CSSProperties
+  const stagger = reduced ? 0 : Math.min(0.07, 0.84 / Math.max(1, total - 1))
 
   function onMove(event: MouseEvent<HTMLButtonElement>) {
     if (!canTilt || !alive) return
@@ -372,7 +374,7 @@ function FlyingCard({
           ? { duration: reduced ? 0.25 : faster && focused ? 0.62 : focused ? 0.9 : 0.7, ease: [0.22, 1, 0.36, 1] }
           : {
               duration: reduced ? 0.4 : 2.25,
-              delay: reduced ? 0 : index * 0.07,
+              delay: reduced ? 0 : index * stagger,
               times: reduced ? undefined : [0, 0.55, 1],
               ease: [0.16, 1, 0.3, 1],
             }
