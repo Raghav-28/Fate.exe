@@ -118,16 +118,17 @@ img { max-width: 100%; }
 
 .brand {
   position: absolute;
-  z-index: 8;
+  z-index: 20;
   top: max(16px, env(safe-area-inset-top));
   left: max(18px, env(safe-area-inset-left));
   display: flex;
   align-items: center;
   gap: 8px;
   margin: 0;
-  pointer-events: none;
   color: var(--ivory);
+  text-decoration: none;
 }
+.brand:focus-visible { outline: 1px solid var(--gold-line); outline-offset: 4px; }
 
 .brand img {
   width: 40px;
@@ -152,6 +153,30 @@ img { max-width: 100%; }
   color: var(--gold);
   margin-left: 1px;
 }
+
+.site-nav {
+  position: absolute;
+  z-index: 20;
+  top: max(22px, calc(env(safe-area-inset-top) + 6px));
+  right: max(18px, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.site-nav-link {
+  color: rgba(243, 234, 216, 0.52);
+  text-decoration: none;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+  transition: color .25s ease, border-color .25s ease;
+}
+.site-nav-link:hover, .site-nav-link.is-active { color: var(--ivory); }
+.site-nav-link.is-active { border-color: rgba(184,149,108,.55); }
+.site-nav-link:focus-visible { outline: 1px solid var(--gold-line); outline-offset: 4px; }
+.site-nav-sep { color: rgba(184,149,108,.45); }
 
 .welcome,
 .deck,
@@ -675,12 +700,218 @@ img { max-width: 100%; }
   to { filter: blur(0); }
 }
 
+.landing,
+.numerology-shell {
+  position: relative;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+  text-align: center;
+  z-index: 4;
+}
+
+.landing-kicker {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.landing-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(3rem, 7.5vw, 6rem);
+  line-height: 0.88;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.landing-copy {
+  margin: 0;
+  max-width: 32rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--ivory-dim);
+}
+
+.landing-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: min(920px, 100%);
+  margin-top: 18px;
+}
+
+.landing-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 30px 28px;
+  border: 1px solid rgba(184, 149, 108, 0.22);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.008));
+  color: inherit;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.35s ease, background-color 0.35s ease, transform 0.35s ease;
+}
+
+.landing-choice:hover {
+  border-color: rgba(184, 149, 108, 0.5);
+  background: linear-gradient(180deg, rgba(184, 149, 108, 0.07), rgba(255, 255, 255, 0.01));
+  transform: translateY(-2px);
+}
+
+.landing-choice:focus-visible {
+  outline: 1px solid var(--gold-line);
+  outline-offset: 4px;
+}
+
+.landing-choice-label,
+.landing-choice-cta,
+.landing-choice-note {
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.landing-choice-label { color: var(--gold); }
+
+.landing-choice-title {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.landing-choice-copy {
+  max-width: 28rem;
+  color: var(--ivory-dim);
+  line-height: 1.6;
+}
+
+.landing-choice-cta {
+  margin-top: 8px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid rgba(184, 149, 108, 0.35);
+  color: var(--ivory);
+}
+
+.landing-choice-note {
+  color: rgba(243, 234, 216, 0.42);
+  letter-spacing: 0.14em;
+}
+
+.numerology-experience { z-index: 4; }
+.numerology-scene {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 20px; padding: max(28px, env(safe-area-inset-top)) 24px max(28px, env(safe-area-inset-bottom)); text-align: center;
+}
+.numerology-heading { margin: 0; font-family: var(--serif); font-weight: 500; font-size: clamp(2.4rem, 6vw, 4.8rem); line-height: 0.92; letter-spacing: 0.03em; text-transform: uppercase; }
+.numerology-disclaimer, .numerology-muted { margin: 0; max-width: 34rem; font-size: 0.82rem; line-height: 1.6; color: rgba(243,234,216,.55); }
+.numerology-field { display: flex; flex-direction: column; gap: 10px; width: min(320px, 100%); text-align: left; }
+.numerology-field span { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.numerology-field input { width: 100%; padding: 14px 16px; border: 1px solid rgba(184,149,108,.35); background: rgba(255,255,255,.02); color: var(--ivory); font: inherit; }
+.numerology-field input:focus-visible { outline: 1px solid var(--gold-line); outline-offset: 2px; }
+.numerology-error { margin: 0; color: #d9a3a3; font-size: .9rem; }
+.numerology-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.numerology-reveal { gap: 28px; }
+.numerology-number-card { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.numerology-big-number { margin: 0; font-family: var(--serif); font-size: clamp(4rem, 10vw, 7rem); line-height: .85; color: var(--ivory); }
+.numerology-calc { margin: 0; color: var(--ivory-dim); letter-spacing: .04em; }
+.loshu-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.numerology-grid-label { margin: 0; font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.loshu-grid { display: grid; grid-template-columns: repeat(3, minmax(72px, 96px)); gap: 8px; }
+.loshu-cell { position: relative; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid rgba(184,149,108,.28); background: rgba(255,255,255,.015); }
+.loshu-cell.has-value { background: rgba(184,149,108,.08); box-shadow: inset 0 0 0 1px rgba(184,149,108,.12); }
+.loshu-number { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; font-family: var(--serif); font-size: clamp(1.5rem, 4vw, 2.2rem); line-height: 1; color: var(--ivory); letter-spacing: .08em; }
+.loshu-glyph { display: inline-block; min-width: .55em; text-align: center; }
+.loshu-cell-id { position: absolute; right: 8px; bottom: 6px; font-size: 10px; color: rgba(243,234,216,.28); }
+.numerology-grid-scene { gap: 18px; }
+.numerology-source { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: min(560px, 100%); }
+.numerology-source-digit { display: inline-grid; place-items: center; min-width: 34px; height: 40px; padding: 0 10px; border: 1px solid rgba(184,149,108,.2); color: var(--ivory-dim); font-family: var(--serif); font-size: 1.4rem; transition: opacity .35s ease, transform .35s ease, border-color .35s ease; }
+.numerology-source-digit.is-active { border-color: rgba(184,149,108,.7); color: var(--ivory); transform: translateY(-2px); }
+.numerology-source-digit.is-placed { opacity: .28; }
+.numerology-source-digit.is-zero { opacity: .45; }
+.numerology-source-digit.is-core { font-size: 1rem; letter-spacing: .04em; color: var(--gold); }
+.numerology-overview-grid { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 36px; align-items: center; width: min(960px, 100%); text-align: left; }
+.numerology-overview-copy { display: flex; flex-direction: column; gap: 14px; }
+.numerology-toggle { display: flex; flex-wrap: wrap; gap: 10px; }
+.numerology-toggle label { padding: 10px 12px; border: 1px solid rgba(184,149,108,.25); font-size: 11px; letter-spacing: .08em; cursor: pointer; color: var(--ivory-dim); }
+.numerology-toggle label.is-on { border-color: rgba(184,149,108,.55); color: var(--ivory); background: rgba(184,149,108,.08); }
+.numerology-toggle input { position: absolute; opacity: 0; }
+.numerology-stats { display: grid; gap: 10px; margin: 0; }
+.numerology-stats div { display: grid; grid-template-columns: 140px 1fr; gap: 12px; }
+.numerology-stats dt { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.numerology-stats dd { margin: 0; color: var(--ivory-dim); }
+.numerology-scroll { overflow-y: auto; justify-content: flex-start; padding-top: max(88px, calc(env(safe-area-inset-top) + 56px)); }
+.numerology-scroll-inner { width: min(980px, 100%); display: flex; flex-direction: column; align-items: center; gap: 28px; padding-bottom: 48px; }
+.numerology-insight-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; width: 100%; text-align: left; }
+.numerology-insight-card, .numerology-reading-section, .numerology-plane-card { border: 1px solid rgba(184,149,108,.18); background: rgba(255,255,255,.015); padding: 22px; }
+.numerology-insight-text, .numerology-reading-section p, .numerology-plane-card p, .numerology-reading-copy p { margin: 0; color: var(--ivory-dim); line-height: 1.7; }
+.numerology-insight-text + .numerology-insight-text { margin-top: 10px; }
+.numerology-reading { align-items: stretch; }
+.numerology-reading-grid { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 32px; width: 100%; align-items: start; text-align: left; }
+.numerology-reading-copy, .numerology-reading-section { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.numerology-reading-section { width: 100%; }
+.numerology-plane-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.numerology-plane-name { font-family: var(--serif); font-size: 1.4rem; color: var(--ivory) !important; }
+.numerology-plane-name span, .numerology-plane-status { color: var(--gold); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
+.numerology-plane-status { margin-top: -4px; }
+
+/* Numerology insights polish */
+.numerology-insights-head { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.numerology-insights-lead { max-width: 42rem; }
+.numerology-core-cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; width: 100%; }
+.numerology-core-card, .numerology-balance-card { border: 1px solid rgba(184,149,108,.2); background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); padding: 24px; text-align: left; }
+.numerology-core-card p:last-child, .numerology-balance-card p:last-child { margin-bottom: 0; }
+.numerology-core-top { display: flex; align-items: baseline; gap: 12px; margin: 8px 0 10px; }
+.numerology-core-num { font-family: var(--serif); font-size: clamp(3rem, 6vw, 4.5rem); line-height: .9; color: var(--ivory); }
+.numerology-core-planet { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.numerology-core-card p { margin: 0; color: var(--ivory-dim); line-height: 1.7; }
+.numerology-balance-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; width: 100%; }
+.numerology-balance-sub { margin: 8px 0 18px; color: var(--ivory-dim); line-height: 1.6; font-size: .95rem; }
+.numerology-present-list { display: flex; flex-direction: column; gap: 14px; }
+.numerology-present-item { display: grid; grid-template-columns: 72px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid rgba(184,149,108,.12); }
+.numerology-present-item:first-child { padding-top: 0; border-top: 0; }
+.num-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 72px; border: 1px solid rgba(184,149,108,.25); background: rgba(184,149,108,.06); }
+.num-pill-value { font-family: var(--serif); font-size: 2rem; line-height: 1; color: var(--ivory); }
+.num-pill-value small { font-size: .9rem; color: var(--gold); margin-left: 2px; }
+.num-pill-planet { font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.numerology-present-title { margin: 0 0 4px; font-family: var(--serif); font-size: 1.45rem; color: var(--ivory); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.numerology-tag { font-family: var(--sans); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--bg); background: rgba(184,149,108,.85); padding: 3px 7px; }
+.numerology-tag-muted { background: rgba(243,234,216,.12); color: var(--ivory-dim); border: 1px solid rgba(184,149,108,.2); }
+.numerology-theme-line { margin: 8px 0 0; font-size: .78rem; letter-spacing: .04em; color: rgba(243,234,216,.62); line-height: 1.5; }
+.numerology-theme-line span { color: var(--gold); text-transform: uppercase; letter-spacing: .14em; font-size: .68rem; margin-right: 6px; }
+.numerology-balance-card-wide { width: 100%; }
+.numerology-repeat-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.numerology-repeat-chip { padding: 10px 14px; border: 1px solid rgba(184,149,108,.24); color: var(--ivory-dim); font-size: .88rem; letter-spacing: .04em; }
+.numerology-repeat-chip strong { font-family: var(--serif); font-size: 1.5rem; color: var(--ivory); margin-right: 2px; }
+.numerology-repeat-chip span { color: var(--gold); margin-left: 6px; font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; }
+@media (hover:hover) { .numerology-core-card:hover, .numerology-balance-card:hover { border-color: rgba(184,149,108,.38); transform: translateY(-1px); transition: border-color .3s ease, transform .3s ease; } }
+
 @media (max-width: 760px) {
   .spread-stage { --spread-w: 128px; height: min(42vh, 360px); }
   .summary-row { gap: 10px; }
   .summary-row img { width: 84px; }
   .farewell-cards { gap: 8px; }
   .welcome-copyblock { gap: 22px; }
+  .landing-choices { grid-template-columns: 1fr; }
+  .landing-choice { padding: 24px 20px; }
+  .site-nav { top: max(62px, calc(env(safe-area-inset-top) + 46px)); right: 50%; transform: translateX(50%); }
+  .numerology-overview-grid, .numerology-reading-grid, .numerology-insight-grid, .numerology-plane-grid, .numerology-core-cards, .numerology-balance-grid { grid-template-columns: 1fr; }
+  .numerology-overview-grid, .numerology-reading-grid { justify-items: center; text-align: center; }
+  .numerology-overview-copy, .numerology-reading-copy, .numerology-reading-section { align-items: center; text-align: center; }
+  .numerology-stats div { grid-template-columns: 1fr; gap: 2px; }
+  .numerology-insight-card, .numerology-reading-section, .numerology-plane-card, .numerology-core-card, .numerology-balance-card { text-align: left; }
+  .numerology-present-item { grid-template-columns: 64px 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
