@@ -17,12 +17,13 @@ const CARD_RATIO = 1200 / 720
 export function gridSlots(count: number, stageW: number, stageH: number, topReserve = 128): Slot[] {
   if (count <= 0 || stageW < 10 || stageH < 10) return []
 
-  const cols = stageW < 760 ? 3 : 4
+  const dense = count > 12
+  const cols = stageW < 760 ? 3 : stageW < 1100 || !dense ? 4 : 5
   const rows = Math.ceil(count / cols)
-  const gutter = stageW < 760 ? 10 : 16
-  const padX = stageW < 760 ? 16 : 36
+  const gutter = stageW < 760 ? (dense ? 8 : 10) : dense ? 12 : 16
+  const padX = stageW < 760 ? 16 : dense ? 24 : 36
   const top = topReserve
-  const bottom = 20
+  const bottom = dense ? 10 : 20
   const availW = stageW - padX * 2
   const availH = Math.max(80, stageH - top - bottom)
 
