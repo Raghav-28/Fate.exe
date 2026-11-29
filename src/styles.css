@@ -630,6 +630,29 @@ img { max-width: 100%; }
   color: rgba(243, 234, 216, 0.38) !important;
 }
 
+.history-note {
+  margin: 0;
+  max-width: 32rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 10px;
+  line-height: 1.7;
+  color: rgba(243, 234, 216, 0.42);
+}
+
+.history-label {
+  display: inline-block;
+  margin-right: 10px;
+  color: var(--gold);
+}
+
+.farewell-copy .history-note {
+  margin-top: 4px !important;
+  font-size: 10px !important;
+  color: rgba(243, 234, 216, 0.42) !important;
+}
+
 @keyframes breathe {
   0%, 100% { opacity: 0.45; transform: scale(1); }
   50% { opacity: 0.85; transform: scale(1.05); }

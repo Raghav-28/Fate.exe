@@ -35,7 +35,9 @@ export default function App() {
       <BrandMark />
       <main className="experience">
         <AnimatePresence>
-          {reading.scene === 'welcome' && <WelcomeScene key="welcome" onBegin={reading.begin} />}
+          {reading.scene === 'welcome' && (
+            <WelcomeScene key="welcome" onBegin={reading.begin} history={reading.history} />
+          )}
         </AnimatePresence>
         <AnimatePresence>
           {deckVisible && (
@@ -70,6 +72,7 @@ export default function App() {
               key="farewell"
               cards={reading.selected}
               story={reading.story}
+              history={reading.history}
               onRestart={reading.restart}
             />
           )}
