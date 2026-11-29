@@ -10,6 +10,7 @@ export function useTarotReading() {
   const [order, setOrder] = useState<TarotCard[]>(() => shuffle(createDeck()))
   const [pickedIds, setPickedIds] = useState<string[]>([])
   const [activeId, setActiveId] = useState<string | null>(null)
+  const [seenIds, setSeenIds] = useState<string[]>([])
   const [palette, setPalette] = useState<Palette>(FALLBACK_PALETTE)
 
   const sceneRef = useRef(scene)
@@ -35,6 +36,10 @@ export function useTarotReading() {
     [order, activeId],
   )
   const story = selected.length === 3 ? weaveReading(selected) : ''
+  const history = useMemo(
+    () => seenIds.map((id) => order.find((card) => card.id === id)?.name ?? id),
+    [seenIds, order],
+  )
 
   useEffect(() => {
     for (const card of order) {
@@ -91,6 +96,7 @@ export function useTarotReading() {
   }, [])
 
   const restart = useCallback(() => {
+    setSeenIds((prev) => [...new Set([...prev, ...pickedRef.current])])
     setOrder(shuffle(createDeck()))
     setPickedIds([])
     setActiveId(null)
@@ -105,6 +111,7 @@ export function useTarotReading() {
     current,
     palette,
     story,
+    history,
     pickedIds,
     pickedCount: pickedIds.length,
     begin,

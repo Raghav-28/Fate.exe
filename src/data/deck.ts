@@ -32,9 +32,19 @@ const IMAGE_BY_ID: Record<number, string> = {
   9: '/cards/the-hermit.jpg',
   10: '/cards/wheel-of-fortune.jpg',
   11: '/cards/justice.jpg',
+  12: '/cards/the-hanged-man.jpg',
+  13: '/cards/death.jpg',
+  14: '/cards/temperance.jpg',
+  15: '/cards/the-devil.jpg',
+  16: '/cards/the-tower.jpg',
+  17: '/cards/the-star.jpg',
+  18: '/cards/the-moon.jpg',
+  19: '/cards/the-sun.jpg',
+  20: '/cards/judgement.jpg',
+  21: '/cards/the-world.jpg',
 }
 
-export const PROTOTYPE_SIZE = 12
+export const PROTOTYPE_SIZE = 22
 
 function slug(name: string): string {
   return name
