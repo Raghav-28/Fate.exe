@@ -20,7 +20,7 @@ export default function NumerologyExperience() {
   useReducedMotion()
 
   return (
-    <div className="world is-open">
+    <div className="world is-open is-page">
       <Atmosphere palette={FALLBACK_PALETTE} />
       <ParticleField tint={FALLBACK_PALETTE.glow} />
       <div className="veil" />

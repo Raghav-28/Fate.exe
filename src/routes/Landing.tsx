@@ -16,7 +16,7 @@ export default function Landing() {
   const step = reduced ? 0.04 : 0.28
 
   return (
-    <div className="world">
+    <div className="world is-page">
       <Atmosphere palette={FALLBACK_PALETTE} />
       <ParticleField tint={FALLBACK_PALETTE.glow} />
       <div className="veil" />
