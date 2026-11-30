@@ -18,24 +18,53 @@ export function gridSlots(count: number, stageW: number, stageH: number, topRese
   if (count <= 0 || stageW < 10 || stageH < 10) return []
 
   const dense = count > 12
-  const cols = stageW < 760 ? 3 : stageW < 1100 || !dense ? 4 : 5
-  const rows = Math.ceil(count / cols)
-  const gutter = stageW < 760 ? (dense ? 8 : 10) : dense ? 12 : 16
-  const padX = stageW < 760 ? 16 : dense ? 24 : 36
+  const narrow = stageW < 760
+  const tablet = stageW >= 760 && stageW < 1100
+  const gutter = narrow ? 6 : tablet ? 10 : 12
+  const padX = narrow ? 8 : tablet ? 20 : 24
   const top = topReserve
-  const bottom = dense ? 10 : 20
+  const bottom = narrow ? 6 : 12
   const availW = stageW - padX * 2
   const availH = Math.max(80, stageH - top - bottom)
+  const maxCardW = narrow ? 150 : tablet ? 184 : 220
 
-  let cardW = Math.min(
-    stageW < 760 ? 118 : stageW < 1100 ? 146 : 168,
-    (availW - gutter * (cols - 1)) / cols,
-  )
+  let cols = Math.min(count, 4)
+  let cardW = 0
+
+  if (narrow) {
+    // Phones get a fixed 4-across grid (the requested layout). Height is the
+    // binding constraint for a 22-card deck, so this is the largest the cards
+    // can be while all remaining cards stay visible without scrolling.
+    const rows = Math.ceil(count / cols)
+    const widthFit = (availW - gutter * (cols - 1)) / cols
+    const heightFit = ((availH - gutter * (rows - 1)) / rows) / CARD_RATIO
+    cardW = Math.max(1, Math.min(maxCardW, widthFit, heightFit))
+  } else {
+    // Try every sensible column count and keep the one that makes cards
+    // largest, so wide screens use fewer rows and don't shrink the cards.
+    const minCols = Math.min(count, dense ? (tablet ? 5 : 6) : count)
+    const maxCols = Math.min(count, dense ? (tablet ? 8 : 10) : count)
+    cols = minCols
+
+    for (let candidate = minCols; candidate <= maxCols; candidate += 1) {
+      const rows = Math.ceil(count / candidate)
+      const widthFit = (availW - gutter * (candidate - 1)) / candidate
+      const heightFit = ((availH - gutter * (rows - 1)) / rows) / CARD_RATIO
+      const fit = Math.min(maxCardW, widthFit, heightFit)
+      if (fit > cardW + 0.5) {
+        cardW = fit
+        cols = candidate
+      }
+    }
+  }
+
+  const rows = Math.ceil(count / cols)
   let cardH = cardW * CARD_RATIO
-  const maxH = (availH - gutter * (rows - 1)) / rows
-  if (cardH > maxH) {
-    cardH = maxH
-    cardW = cardH / CARD_RATIO
+
+  if (!Number.isFinite(cardW) || cardW <= 0) {
+    // Extremely small viewport fallback: keep cards usable rather than collapsing.
+    cardW = Math.max(48, (availW - gutter * (cols - 1)) / cols)
+    cardH = cardW * CARD_RATIO
   }
 
   const totalH = rows * cardH + (rows - 1) * gutter
