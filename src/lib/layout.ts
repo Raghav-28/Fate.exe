@@ -21,20 +21,20 @@ export function gridSlots(count: number, stageW: number, stageH: number, topRese
   const narrow = stageW < 760
   const tablet = stageW >= 760 && stageW < 1100
   const gutter = narrow ? 6 : tablet ? 10 : 12
-  const padX = narrow ? 8 : tablet ? 20 : 24
+  const padX = narrow ? 8 : tablet ? 16 : 16
   const top = topReserve
-  const bottom = narrow ? 6 : 12
+  const bottom = narrow ? 6 : 10
   const availW = stageW - padX * 2
   const availH = Math.max(80, stageH - top - bottom)
-  const maxCardW = narrow ? 150 : tablet ? 184 : 220
+  const maxCardW = narrow ? 150 : tablet ? 210 : 260
 
-  let cols = Math.min(count, 4)
+  let cols = Math.min(count, 5)
   let cardW = 0
 
   if (narrow) {
-    // Phones get a fixed 4-across grid (the requested layout). Height is the
-    // binding constraint for a 22-card deck, so this is the largest the cards
-    // can be while all remaining cards stay visible without scrolling.
+    // Phones get a fixed 5-across grid. Height is the binding constraint for a
+    // 22-card deck, so this is the largest the cards can be while all remaining
+    // cards stay visible without scrolling.
     const rows = Math.ceil(count / cols)
     const widthFit = (availW - gutter * (cols - 1)) / cols
     const heightFit = ((availH - gutter * (rows - 1)) / rows) / CARD_RATIO
@@ -42,8 +42,8 @@ export function gridSlots(count: number, stageW: number, stageH: number, topRese
   } else {
     // Try every sensible column count and keep the one that makes cards
     // largest, so wide screens use fewer rows and don't shrink the cards.
-    const minCols = Math.min(count, dense ? (tablet ? 5 : 6) : count)
-    const maxCols = Math.min(count, dense ? (tablet ? 8 : 10) : count)
+    const minCols = Math.min(count, dense ? (tablet ? 6 : 8) : count)
+    const maxCols = Math.min(count, dense ? (tablet ? 10 : 12) : count)
     cols = minCols
 
     for (let candidate = minCols; candidate <= maxCols; candidate += 1) {
