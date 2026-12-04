@@ -1,13 +1,20 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { createDeck } from '../data/deck'
+import { createDeck, WALL_SIZE } from '../data/deck'
 import { extractPalette, FALLBACK_PALETTE } from '../lib/palette'
 import { weaveReading } from '../lib/reading'
 import { shuffle } from '../lib/shuffle'
 import type { Palette, Scene, TarotCard } from '../types'
 
+// Each sitting draws a face-down spread from the full 78-card deck. Keeping the
+// wall finite preserves the cinematic all-visible grid while letting every card
+// in the deck appear across readings.
+function drawWall(): TarotCard[] {
+  return shuffle(createDeck()).slice(0, WALL_SIZE)
+}
+
 export function useTarotReading() {
   const [scene, setScene] = useState<Scene>('welcome')
-  const [order, setOrder] = useState<TarotCard[]>(() => shuffle(createDeck()))
+  const [order, setOrder] = useState<TarotCard[]>(drawWall)
   const [pickedIds, setPickedIds] = useState<string[]>([])
   const [activeId, setActiveId] = useState<string | null>(null)
   const [seenIds, setSeenIds] = useState<string[]>([])
@@ -97,7 +104,7 @@ export function useTarotReading() {
 
   const restart = useCallback(() => {
     setSeenIds((prev) => [...new Set([...prev, ...pickedRef.current])])
-    setOrder(shuffle(createDeck()))
+    setOrder(drawWall())
     setPickedIds([])
     setActiveId(null)
     setPalette(FALLBACK_PALETTE)
