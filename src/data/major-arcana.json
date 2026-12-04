@@ -1,9 +1,10 @@
 {
   "metadata": {
-    "source": "Oraclume (https://oraclume.com)",
+    "source": "Oraclume (https://oraclume.com) base text; Golden Dawn correspondences cross-checked against the StarTarot RWS dataset (https://github.com/StarTarotOnline/tarot-rws-dataset, CC BY 4.0)",
     "description": "Complete 22-card Major Arcana dataset with meanings, keywords, and interpretations",
-    "license": "CC0 1.0 Universal (Public Domain)",
-    "last_updated": "2026-05-28"
+    "license": "CC0 1.0 Universal (Public Domain); correspondence layer CC BY 4.0",
+    "attribution_note": "The Fool, The Hanged Man and Judgement use modern outer-planet attributions (Uranus, Neptune, Pluto). All other correspondences follow the Golden Dawn.",
+    "last_updated": "2026-12-03"
   },
   "cards": [
     {
@@ -13,16 +14,16 @@
       "arcana": "Major",
       "keywords": ["beginnings", "innocence", "spontaneity", "free spirit", "adventure"],
       "upright": {
-        "meaning": "New beginnings, fresh start, spontaneity, living in the moment, trusting the universe. The Fool represents the pure potential of embarking on an unknown journey with optimism.",
-        "love": "A new romantic adventure or taking a chance on love. Being open and vulnerable with someone new.",
-        "career": "Starting a new job, launching a venture, or taking a creative risk. Fresh approach to work.",
-        "finance": "Unplanned spending or financial adventure. Caution needed before major investments."
+        "meaning": "The first step taken before you feel ready. The Fool is pure potential: an open road, a light pack, and the willingness to look foolish in exchange for something real. Beginnings ask for trust more than certainty.",
+        "love": "A fresh start or a leap into something you cannot predict. Let yourself be curious instead of guarded.",
+        "career": "A new role, a bold creative risk, or a path no one has mapped for you. Start before you feel qualified.",
+        "finance": "A beginner's approach to money. Freedom is worth protecting, but do read the terms before you sign."
       },
       "reversed": {
-        "meaning": "Recklessness, risk-taking without thought, naivety, holding back due to fear, missed opportunities.",
-        "love": "Fear of commitment or jumping into relationships too quickly without thinking.",
-        "career": "Quitting impulsively or being too afraid to take a necessary career risk.",
-        "finance": "Financial recklessness or paralysis in making money decisions."
+        "meaning": "The leap is either reckless or refused. Reversed, the Fool warns of jumping without a plan, or of standing at the edge inventing reasons to never move. Fear and impulsiveness are both ways of avoiding the truth.",
+        "love": "Jumping in too fast, or staying too guarded to begin at all. Slow down enough to know what you actually want.",
+        "career": "Quitting on impulse or freezing before a necessary risk. Get counsel, then decide.",
+        "finance": "Unplanned spending or paralysis around money decisions. A simple budget is the antidote to both."
       },
       "element": "Air",
       "astrological": "Uranus",
@@ -35,18 +36,18 @@
       "arcana": "Major",
       "keywords": ["willpower", "skill", "manifestation", "resourcefulness", "power"],
       "upright": {
-        "meaning": "Manifestation, resourcefulness, inspired action. You have all the tools you need. The Magician represents the ability to turn ideas into reality through willpower and focus.",
-        "love": "Charisma and attraction. A powerful connection where both partners bring their best selves.",
-        "career": "Confidence in your skills. A time to take initiative and showcase your talents.",
-        "finance": "Resourcefulness in money matters. Good time to start a new financial venture."
+        "meaning": "Everything you need is already on the table. The Magician is focused will: the ability to gather your tools, name your intention, and turn an idea into something real. Power here is applied attention, not magic tricks.",
+        "love": "Charisma and clear intention. Say what you want and mean it; attraction follows honesty.",
+        "career": "A moment to showcase your skill and take initiative. You are more prepared than you feel.",
+        "finance": "Resourcefulness with what you have. A good time to launch, negotiate, or monetize a skill."
       },
       "reversed": {
-        "meaning": "Manipulation, untapped potential, trickery, wasted talent, cunning.",
-        "love": "Game-playing or manipulation. Someone may be hiding their true intentions.",
-        "career": "Underutilized skills or someone taking credit for your work.",
-        "finance": "Scams or financial manipulation. Check the fine print."
+        "meaning": "The tools are there, but the will is scattered or misused. Reversed, the Magician can mean manipulation, wasted talent, or the gap between a clever pitch and honest follow-through.",
+        "love": "Game-playing or charm without substance. Watch what someone does, not what they say.",
+        "career": "Underused skills or credit taken for your work. Protect your ideas and your name.",
+        "finance": "Scams, hidden fees, or a financial trick. Read the fine print and trust your unease."
       },
-      "element": "Fire",
+      "element": "Air",
       "astrological": "Mercury",
       "yes_no": "Yes — take decisive action"
     },
@@ -57,16 +58,16 @@
       "arcana": "Major",
       "keywords": ["intuition", "mystery", "subconscious", "inner knowledge", "wisdom"],
       "upright": {
-        "meaning": "Trust your intuition, look beneath the surface, silence is wisdom. The High Priestess represents the bridge between conscious and unconscious mind. Listen to your inner voice.",
-        "love": "Deep intuitive connection. Things are not yet revealed — patience and trust in the process.",
-        "career": "Trust your gut on a business decision. Hidden information may come to light.",
-        "finance": "Follow your intuition about investments. Not everything is as it seems on paper."
+        "meaning": "The answer is not on the surface yet. The High Priestess is deep intuition, quiet knowing, and respect for what has not been revealed. Sit with the question before you force a decision; the veil lifts in its own time.",
+        "love": "A connection with depth that is not ready to be named. Trust what you sense more than what you are told.",
+        "career": "Gut instinct about a person or opportunity is worth listening to. Some information is still hidden.",
+        "finance": "Not everything is as it appears on paper. Pause before an investment and check what is unspoken."
       },
       "reversed": {
-        "meaning": "Ignoring intuition, secrets revealed, withdrawal, superficial knowledge.",
-        "love": "Secrets in a relationship or denying your true feelings about someone.",
-        "career": "Ignoring workplace politics or refusing to listen to your instincts about a project.",
-        "finance": "Missing subtle financial cues or keeping your head in the sand about money issues."
+        "meaning": "The inner voice is being ignored, or secrets are doing the talking. Reversed, the High Priestess warns against superficial knowledge, self-deception, and refusing to hear what you already know.",
+        "love": "Secrets or unspoken feelings distort the relationship. Honesty begins with yourself.",
+        "career": "Ignoring red flags or workplace politics. Your instincts are data; use them.",
+        "finance": "Avoidance around money or trusting advice that feels wrong. Look beneath the reassuring surface."
       },
       "element": "Water",
       "astrological": "Moon",
@@ -79,16 +80,16 @@
       "arcana": "Major",
       "keywords": ["femininity", "abundance", "nature", "nurturing", "fertility"],
       "upright": {
-        "meaning": "Abundance, fertility, beauty, nurturing, connection to nature. The Empress embodies the Divine Feminine — creative abundance, growth, and nurturing energy.",
-        "love": "A relationship blooming and growing. Fertility, pregnancy, or deep emotional nurturing.",
-        "career": "Creative projects flourishing. Growth and expansion in business.",
-        "finance": "Financial abundance and comfort. Wealth flowing naturally."
+        "meaning": "Growth that comes from care. The Empress is abundance, sensuality, and the slow thriving of anything tended with patience. She asks you to receive as generously as you give, and to let beauty be part of the point.",
+        "love": "A relationship that is blooming through tenderness and attention. Nurture it without smothering it.",
+        "career": "Creative work flourishes when given room. A fertile season for building something with heart.",
+        "finance": "Comfort and abundance are available. Enjoy them, and keep tending the source."
       },
       "reversed": {
-        "meaning": "Creative block, dependence, neglect of self-care, emptiness.",
-        "love": "Smothering or codependency. Difficulty nurturing or being nurtured.",
-        "career": "Stalled creative projects or burnout from giving too much.",
-        "finance": "Over-spending on comfort or neglecting financial health."
+        "meaning": "The garden is neglected or overwatered. Reversed, the Empress points to creative block, codependency, and giving so much to others that your own roots dry out. Self-care is not indulgence here; it is maintenance.",
+        "love": "Smothering or self-neglect disguised as devotion. Let yourself be nurtured too.",
+        "career": "Burnout from overgiving or a creative project starved of rest. Refill before you pour.",
+        "finance": "Overspending for comfort or ignoring financial health. Care for your resources as you would a living thing."
       },
       "element": "Earth",
       "astrological": "Venus",
@@ -101,16 +102,16 @@
       "arcana": "Major",
       "keywords": ["authority", "structure", "stability", "power", "protection"],
       "upright": {
-        "meaning": "Authority, structure, discipline, stability, leadership. The Emperor represents order, rules, and the masculine principle of building solid foundations through discipline.",
-        "love": "Stable committed relationship. Need for structure and clear boundaries.",
-        "career": "Leadership role, promotion, or authority figure. Time to take charge.",
-        "finance": "Financial stability through discipline. Good time to set budgets and long-term plans."
+        "meaning": "Structure creates freedom. The Emperor is discipline, boundaries, and the steady authority that protects what matters. He asks you to build a container strong enough to hold your life, then lead within it fairly.",
+        "love": "Stability and clear commitment. Healthy boundaries make the relationship safer, not colder.",
+        "career": "A time to lead, take charge, or put systems in place. Authority earned through consistency.",
+        "finance": "Financial stability through discipline. Budgets, plans, and long-term structures pay off now."
       },
       "reversed": {
-        "meaning": "Rigidity, excessive control, tyranny, lack of discipline, power struggles.",
-        "love": "Controlling partner or power struggles in the relationship.",
-        "career": "Micromanagement or rebellion against authority. Outdated systems.",
-        "finance": "Too rigid with money or financial control issues in relationships."
+        "meaning": "Order has hardened into control, or collapsed into chaos. Reversed, the Emperor warns of rigidity, micromanagement, and power used to protect insecurity rather than people.",
+        "love": "Control, power struggles, or a partner who confuses dominance with care. Rebalance the authority.",
+        "career": "Micromanagement, outdated systems, or rebellion against a rigid boss. Build a better structure.",
+        "finance": "Rigid money rules or control issues tied to finances. Flexibility is part of a sound plan."
       },
       "element": "Fire",
       "astrological": "Aries",
@@ -123,16 +124,16 @@
       "arcana": "Major",
       "keywords": ["tradition", "spiritual guidance", "education", "conformity", "belief"],
       "upright": {
-        "meaning": "Spiritual wisdom, tradition, conformity, education, guidance from institutions. The Hierophant represents established belief systems and traditional knowledge.",
-        "love": "Traditional relationship values, commitment through marriage or ceremony.",
-        "career": "Mentorship, training, working within established systems and protocols.",
-        "finance": "Traditional financial advice. Consulting an expert or following proven strategies."
+        "meaning": "Wisdom passed down through a tradition. The Hierophant is mentorship, education, and the value of proven structures. Sometimes the brave move is to learn the rules before deciding which ones to rewrite.",
+        "love": "Traditional commitment, shared values, or a relationship blessed by community. Ceremony can matter.",
+        "career": "Mentorship, training, or working within an established system. Learn from those who came before.",
+        "finance": "Conventional financial advice is useful now. A trusted expert or proven strategy beats improvisation."
       },
       "reversed": {
-        "meaning": "Rebellion, unorthodox approaches, questioning authority, non-conformity.",
-        "love": "Breaking traditions in relationships. Non-traditional partnership structures.",
-        "career": "Challenging workplace norms or leaving a traditional career path.",
-        "finance": "Questioning conventional financial wisdom. Alternative investments."
+        "meaning": "The old rules no longer fit. Reversed, the Hierophant is healthy rebellion: questioning dogma, leaving a tradition that constrained you, and finding your own authority. It can also mean hollow conformity.",
+        "love": "Breaking from expectations or a relationship that does not fit the traditional mold. Define commitment for yourselves.",
+        "career": "Leaving a conventional path or challenging workplace norms. Make sure the departure is chosen, not reactive.",
+        "finance": "Questioning conventional money wisdom or exploring alternatives. Test unorthodox advice carefully."
       },
       "element": "Earth",
       "astrological": "Taurus",
@@ -145,16 +146,16 @@
       "arcana": "Major",
       "keywords": ["love", "harmony", "relationships", "choices", "alignment"],
       "upright": {
-        "meaning": "Love, harmony, meaningful connections, choices aligned with values. The Lovers represent a crossroads where heart and values guide the decision.",
-        "love": "Deep romantic connection, soulmate energy. A significant relationship choice.",
-        "career": "Choosing a career path that aligns with your values. Partnership opportunities.",
-        "finance": "Financial decisions that reflect your values. Joint financial ventures."
+        "meaning": "A choice made with the whole self. The Lovers is union, but it is also alignment: heart, values, and action pointing the same way. Real intimacy asks you to be known, not just wanted.",
+        "love": "A deep, conscious connection or a significant relationship choice. Choose from honesty, not fear.",
+        "career": "A career decision that must match your values. Partnership opportunities built on trust.",
+        "finance": "Joint decisions or financial choices that reflect who you want to be. Align money with values."
       },
       "reversed": {
-        "meaning": "Disconnection, imbalance, misalignment of values, broken relationships.",
-        "love": "Relationship challenges, breakups, or values not aligning between partners.",
-        "career": "Career choice driven by pressure rather than passion.",
-        "finance": "Financial decisions that conflict with your values."
+        "meaning": "The alignment is broken: values clash, communication fails, or a choice is being avoided. Reversed, the Lovers asks whether you are in this honestly, or only performing harmony.",
+        "love": "Mismatched values, temptation, or a breakup that reveals what was not said. Choose integrity.",
+        "career": "A career path chosen from pressure rather than purpose. Reconnect work to what you believe.",
+        "finance": "Financial choices that conflict with your values or a partner's. Talk about money openly."
       },
       "element": "Air",
       "astrological": "Gemini",
@@ -167,16 +168,16 @@
       "arcana": "Major",
       "keywords": ["willpower", "determination", "victory", "control", "drive"],
       "upright": {
-        "meaning": "Willpower, determination, victory through focused effort, overcoming opposition. The Chariot represents triumph through discipline and control.",
-        "love": "Taking control of relationship direction. Strong determination to make it work.",
-        "career": "Career victory through hard work. Ambitious drive leading to success.",
-        "finance": "Financial goals achieved through discipline and determination."
+        "meaning": "Victory through focused will. The Chariot is momentum held in two hands: opposing forces harnessed toward one direction. Success now depends less on luck than on discipline and a clear destination.",
+        "love": "Determination to make the relationship work. Keep steering toward the same future.",
+        "career": "Ambition and hard work bring advancement. Stay focused and do not let distraction split the reins.",
+        "finance": "Financial goals reached through discipline. Keep executing the plan."
       },
       "reversed": {
-        "meaning": "Lack of direction, aggression, obstacles, loss of control, willpower failure.",
-        "love": "Relationship power struggles or losing direction in the partnership.",
-        "career": "Burnout from pushing too hard or losing sight of goals.",
-        "finance": "Reckless financial moves or losing control of budget."
+        "meaning": "The chariot veers off course. Reversed, it points to burnout, aggression, and willpower turned against yourself. Pushing harder is not the answer when you have lost the direction.",
+        "love": "Power struggles or a relationship driven by momentum rather than connection. Stop and reorient.",
+        "career": "Burnout from overdrive or a goal that no longer fits. Reassess where you are actually going.",
+        "finance": "Reckless moves or losing control of the budget. Slow the pace before something breaks."
       },
       "element": "Water",
       "astrological": "Cancer",
@@ -189,16 +190,16 @@
       "arcana": "Major",
       "keywords": ["courage", "inner strength", "compassion", "patience", "gentle power"],
       "upright": {
-        "meaning": "Inner strength, courage, compassion, patience, gentle control. True power comes from gentleness and inner fortitude, not domination.",
-        "love": "Gentle strength in relationships. Patience and understanding with your partner.",
-        "career": "Courage to face workplace challenges. Leading with compassion and patience.",
-        "finance": "Financial patience. The discipline to stay the course with long-term plans."
+        "meaning": "Power that does not need to roar. Strength is the quiet mastery of instinct through patience and compassion. The lion is not defeated; it is befriended. True courage here is gentle, persistent, and self-aware.",
+        "love": "Patience and emotional maturity. Meet intensity with calm rather than reaction.",
+        "career": "Courage to face pressure without becoming harsh. Lead with steadiness and self-respect.",
+        "finance": "Discipline that feels kind rather than punitive. Stay the course with long-term plans."
       },
       "reversed": {
-        "meaning": "Self-doubt, insecurity, weakness, lack of courage, feeling overwhelmed.",
-        "love": "Losing patience in relationships or feeling emotionally drained.",
-        "career": "Imposter syndrome or feeling unable to handle workplace pressure.",
-        "finance": "Anxiety about money leading to poor decisions."
+        "meaning": "The inner lion is either caged or running loose. Reversed, Strength shows self-doubt, raw reactivity, and the exhaustion of pretending to be fine. Gentleness toward yourself is the way back.",
+        "love": "Losing patience, insecurity, or emotional depletion. Ask for what you need instead of enduring in silence.",
+        "career": "Imposter feelings or a sense of being unable to cope. Support is a strength, not a failure.",
+        "finance": "Money anxiety driving poor decisions. Calm the nervous system before you act."
       },
       "element": "Fire",
       "astrological": "Leo",
@@ -211,16 +212,16 @@
       "arcana": "Major",
       "keywords": ["introspection", "solitude", "wisdom", "reflection", "inner guidance"],
       "upright": {
-        "meaning": "Solitude, introspection, inner guidance, soul-searching. Sometimes the wisest choice is to withdraw and seek answers within.",
-        "love": "Time alone needed in relationships. A period of reflection before committing.",
-        "career": "Working independently or pursuing knowledge. A sabbatical or research phase.",
-        "finance": "Careful financial planning and conservative money management."
+        "meaning": "A light held close, not broadcast. The Hermit is deliberate solitude: stepping away from noise to hear your own counsel. Withdrawal here is purposeful. The answer you need is quieter than the crowd.",
+        "love": "Space for reflection before committing or recommitting. Solitude can protect intimacy, not threaten it.",
+        "career": "Deep work, research, or a sabbatical. Step back to see the path clearly.",
+        "finance": "Careful, private planning. Simplify and get honest about what you actually need."
       },
       "reversed": {
-        "meaning": "Isolation, loneliness, withdrawal from others, refusing help.",
-        "love": "Emotional withdrawal from partner. Too much time alone.",
-        "career": "Overworking in isolation or refusing to collaborate.",
-        "finance": "Being too isolated with financial decisions. Need for advice."
+        "meaning": "Solitude has curdled into isolation. Reversed, the Hermit warns of hiding from life, refusing help, and mistaking avoidance for wisdom. Even the hermit eventually returns with the lantern.",
+        "love": "Emotional withdrawal that leaves a partner alone. Come back before the distance hardens.",
+        "career": "Working in isolation or refusing collaboration. Let others in.",
+        "finance": "Making money decisions alone when you need advice. Ask someone trustworthy."
       },
       "element": "Earth",
       "astrological": "Virgo",
@@ -233,16 +234,16 @@
       "arcana": "Major",
       "keywords": ["change", "cycles", "destiny", "turning point", "luck"],
       "upright": {
-        "meaning": "Change, cycles, destiny, karma, turning point. Life moves in cycles — what goes around comes around. Embrace change as a natural force.",
-        "love": "Fate bringing people together. Relationship going through a cycle of change.",
-        "career": "Career turning point, promotion, or unexpected opportunity.",
-        "finance": "Financial cycles turning upward. Good fortune in money matters."
+        "meaning": "The wheel turns and the view changes. Wheel of Fortune is cycle, timing, and the humbling truth that not everything is in your hands. Ride the turn with awareness; what rises also teaches.",
+        "love": "Fate or timing shifts the relationship. Meet the change openly rather than gripping the past.",
+        "career": "A turning point, promotion, or unexpected opening. Be ready to move when the moment comes.",
+        "finance": "A financial cycle shifts upward. Use the good turn wisely; do not mistake luck for permanence."
       },
       "reversed": {
-        "meaning": "Bad luck, resistance to change, broken cycles, lack of control.",
-        "love": "Relationship feeling stuck or going in circles. Bad timing.",
-        "career": "Resisting necessary workplace changes. Feeling stuck.",
-        "finance": "Financial downturn or unexpected losses."
+        "meaning": "The wheel feels stuck, or it is turning against you. Reversed, this card is resistance to change, bad timing, and the illusion that you can hold a cycle still. Release the grip and the motion resumes.",
+        "love": "Going in circles or a relationship stuck on repeat. Change the pattern or the position.",
+        "career": "Resisting necessary change or feeling trapped by circumstance. Control what you can.",
+        "finance": "A downturn or unexpected loss. Protect the basics and wait for the next turn."
       },
       "element": "Fire",
       "astrological": "Jupiter",
@@ -255,16 +256,16 @@
       "arcana": "Major",
       "keywords": ["fairness", "truth", "law", "accountability", "balance"],
       "upright": {
-        "meaning": "Justice, fairness, truth, cause and effect, legal matters. The scales must be balanced. Honesty and accountability will prevail.",
-        "love": "Fairness in relationships. Honest communication and accountability.",
-        "career": "Legal contracts, fair treatment at work. Truth about a business situation.",
-        "finance": "Fair settlements, tax matters, legal financial decisions."
+        "meaning": "Cause and effect, weighed honestly. Justice is truth, accountability, and the clear-eyed balancing of the scales. What you put in returns to you. Act with integrity and accept the verdict.",
+        "love": "Fairness and honest communication. Accountability restores trust; avoidance erodes it.",
+        "career": "Contracts, fair treatment, or a decision made on merit. Keep records and tell the truth.",
+        "finance": "Fair settlements, taxes, and legal money matters. Review terms and honor obligations."
       },
       "reversed": {
-        "meaning": "Injustice, dishonesty, lack of accountability, legal troubles.",
-        "love": "Unfair treatment in relationship. Avoiding accountability.",
-        "career": "Workplace injustice or legal issues. Dishonest colleagues.",
-        "finance": "Financial fraud or unfair contracts."
+        "meaning": "The scales are rigged. Reversed, Justice points to dishonesty, unfair treatment, and avoiding accountability. It can also mean being too harsh a judge of yourself. Truth is still the way through.",
+        "love": "Unfairness or blame without ownership. Name the imbalance and ask for repair.",
+        "career": "Workplace injustice or dishonest colleagues. Document what happens.",
+        "finance": "Fraud, hidden penalties, or an unfair contract. Review every clause before you sign."
       },
       "element": "Air",
       "astrological": "Libra",
@@ -277,16 +278,16 @@
       "arcana": "Major",
       "keywords": ["surrender", "pause", "new perspective", "sacrifice", "letting go"],
       "upright": {
-        "meaning": "Pause, surrender, new perspective, letting go, sacrifice. Sometimes the best action is non-action. See the world from a different angle.",
-        "love": "Taking a relationship pause. Seeing your partnership from a new perspective.",
-        "career": "Waiting period in career. A necessary pause before the next move.",
-        "finance": "Financial holding pattern. Not the time for major money moves."
+        "meaning": "A willing pause that changes the view. The Hanged Man is surrender without defeat: releasing control long enough to see from another angle. Not every delay is a failure; some are a doorway.",
+        "love": "A needed pause or a shift in perspective. Let the relationship breathe before you force a verdict.",
+        "career": "A waiting period or a new way of looking at the work. Pause before the next move.",
+        "finance": "A holding pattern. This is not the moment for big money moves; let the picture clarify."
       },
       "reversed": {
-        "meaning": "Stalling, resistance to sacrifice, delay, stalling, martyrdom.",
-        "love": "Staying in a relationship that needs to end. Martyr mentality.",
-        "career": "Delays at work or refusing to let go of a failing project.",
-        "finance": "Financial limbo. Unwilling to make necessary cutbacks."
+        "meaning": "The pause has become a stall. Reversed, the Hanged Man warns of martyrdom, pointless delay, and refusing to make a sacrifice that would actually free you. Waiting is not wisdom when it is fear.",
+        "love": "Staying in something that has ended, or refusing to see a partner clearly. Stop waiting for a change that requires a decision.",
+        "career": "Delaying a necessary move or clinging to a failing project. Let go.",
+        "finance": "Financial limbo from avoiding cutbacks. Make the uncomfortable adjustment."
       },
       "element": "Water",
       "astrological": "Neptune",
@@ -299,16 +300,16 @@
       "arcana": "Major",
       "keywords": ["transformation", "endings", "rebirth", "change", "release"],
       "upright": {
-        "meaning": "Transformation, endings leading to new beginnings, release of the old, metamorphosis. Death rarely means physical death — it represents profound inner change.",
-        "love": "Ending of a relationship cycle to make way for something new. Profound personal transformation.",
-        "career": "Job ending or career transformation. Old role dying to make way for new growth.",
-        "finance": "Financial transformation. Closing old accounts and starting fresh."
+        "meaning": "An ending that makes room for life. Death is transformation, not literal death: the season that closes so another can begin. Grieve what is over, and do not drag its body into the next chapter.",
+        "love": "A relationship cycle ends or transforms fundamentally. Let what is finished be finished.",
+        "career": "A role or phase concludes. The ending clears space for growth you could not have forced.",
+        "finance": "Close old accounts, habits, or debts. A clean slate is being offered."
       },
       "reversed": {
-        "meaning": "Resistance to change, stagnation, repeating patterns, refusing to let go.",
-        "love": "Holding onto a dead relationship. Fear of moving on.",
-        "career": "Staying in a dead-end job. Fear of change holding you back.",
-        "finance": "Financial stagnation. Refusing to change money habits."
+        "meaning": "The ending is being refused. Reversed, Death shows stagnation, repeated patterns, and the exhaustion of keeping something alive past its time. The change you resist is already happening.",
+        "love": "Holding onto a dead relationship out of fear. Grief now is kinder than slow decay.",
+        "career": "Staying in a dead-end role. Fear of change is the real constraint.",
+        "finance": "Refusing to change money habits. The old way is no longer working."
       },
       "element": "Water",
       "astrological": "Scorpio",
@@ -321,16 +322,16 @@
       "arcana": "Major",
       "keywords": ["balance", "moderation", "patience", "harmony", "healing"],
       "upright": {
-        "meaning": "Balance, moderation, patience, finding middle ground, healing, flow. Life is about integration and harmony — bring opposing forces together.",
-        "love": "Balanced healthy relationship. Patience and compromise with partner.",
-        "career": "Work-life balance. Steady progress through consistent effort.",
-        "finance": "Balanced financial approach. Saving and spending in harmony."
+        "meaning": "The slow art of mixing. Temperance is integration: patience, proportion, and the healing that comes from refusing extremes. Opposites can be blended rather than fought. Moderation here is not blandness; it is mastery.",
+        "love": "Balance, patience, and compromise. Two different people finding a third way together.",
+        "career": "Steady, sustainable progress. Work-life balance is part of the strategy, not a distraction.",
+        "finance": "A balanced approach to saving and spending. Consistency beats intensity."
       },
       "reversed": {
-        "meaning": "Imbalance, excess, extremes, lack of harmony, impatience.",
-        "love": "Relationship imbalance. One person giving too much or taking too much.",
-        "career": "Overwork or underwork. Lack of moderation in professional life.",
-        "finance": "Extreme spending or extreme frugality. Imbalance."
+        "meaning": "The mixture is off. Reversed, Temperance points to excess, impatience, and extremes that leave you depleted. The correction is not another extreme, but a return to rhythm.",
+        "love": "Imbalance in effort or emotion. One person gives too much while the other takes.",
+        "career": "Overwork or underwork, with no sustainable middle. Restore a rhythm you can keep.",
+        "finance": "Binge spending or punishing frugality. Find a middle you can actually live with."
       },
       "element": "Fire",
       "astrological": "Sagittarius",
@@ -343,16 +344,16 @@
       "arcana": "Major",
       "keywords": ["bondage", "addiction", "materialism", "shadow self", "trapped"],
       "upright": {
-        "meaning": "Bondage, addiction, materialism, playfulness with dark edges. The chains are self-imposed. Recognize what holds you captive and reclaim your freedom.",
-        "love": "Toxic relationships, codependency, or intense sexual attraction that binds.",
-        "career": "Feeling trapped at work. Unhealthy attachment to money or status.",
-        "finance": "Financial bondage through debt. Material overconsumption."
+        "meaning": "The chains are loose enough to remove. The Devil names what holds you: addiction, shame, materialism, or a bargain with your own shadow. The card is not a curse; it is an honest mirror held up to attachment.",
+        "love": "Intense attraction with a power imbalance, or a bond that keeps you smaller. Look honestly at what keeps you there.",
+        "career": "Feeling trapped by money, status, or a role you have outgrown. Reclaim your agency.",
+        "finance": "Debt or consumption used to fill a deeper need. Break the cycle gently but deliberately."
       },
       "reversed": {
-        "meaning": "Release, breaking free, reclaiming power, overcoming addiction.",
-        "love": "Breaking free from a toxic relationship. Reclaiming personal power.",
-        "career": "Leaving a toxic workplace. Breaking free from materialism.",
-        "finance": "Breaking debt cycles. Financial detox and fresh start."
+        "meaning": "The spell is breaking. Reversed, the Devil is release: naming the addiction, leaving the toxic arrangement, and taking back the power you handed away. The first step is usually admitting the chain was there.",
+        "love": "Leaving a toxic pattern or reclaiming yourself within a relationship. Freedom is possible.",
+        "career": "Leaving a toxic workplace or loosening the grip of status. Choose health.",
+        "finance": "Breaking a debt cycle or a shame spiral around money. Start with one honest step."
       },
       "element": "Earth",
       "astrological": "Capricorn",
@@ -365,16 +366,16 @@
       "arcana": "Major",
       "keywords": ["sudden change", "upheaval", "revelation", "crisis", "awakening"],
       "upright": {
-        "meaning": "Sudden upheaval, revelation, disruption, awakening. The Tower destroys false structures to make way for truth. Painful but necessary.",
-        "love": "Sudden breakup or relationship revelation. Shocking truth coming to light.",
-        "career": "Unexpected job loss or company restructuring. A shake-up that needed to happen.",
-        "finance": "Sudden financial loss or unexpected expense. A financial wake-up call."
+        "meaning": "The structure that was never true comes down. The Tower is sudden upheaval and revelation: a shock that clears away what was built on false ground. It hurts because it matters, and it frees because it is honest.",
+        "love": "A sudden revelation or breakup exposes what was unstable. Let the truth rebuild the foundation.",
+        "career": "A shake-up, restructuring, or job loss that forces a realignment. The collapse is information.",
+        "finance": "A sudden loss or expense. Stabilize first, then rebuild on firmer ground."
       },
       "reversed": {
-        "meaning": "Avoiding disaster, resistance to change, delaying the inevitable, personal crisis.",
-        "love": "Trying to prevent relationship collapse. Avoiding the truth.",
-        "career": "Delaying necessary career change. Resisting unavoidable restructuring.",
-        "finance": "Avoiding financial reality. Preventing necessary money changes."
+        "meaning": "The collapse is postponed, not prevented. Reversed, the Tower is resistance to an inevitable change, or the quieter inner crisis of knowing something must end. Delaying it usually makes the fall harder.",
+        "love": "Avoiding a necessary breakup or a truth that will not stay hidden. Face it now.",
+        "career": "Delaying a needed career change or resisting restructuring. Adapt before you are forced to.",
+        "finance": "Avoiding financial reality. Small honest corrections now prevent a larger shock."
       },
       "element": "Fire",
       "astrological": "Mars",
@@ -387,16 +388,16 @@
       "arcana": "Major",
       "keywords": ["hope", "inspiration", "serenity", "purpose", "renewal"],
       "upright": {
-        "meaning": "Hope, inspiration, healing, renewal, serenity, purpose. After the storm comes peace. Trust in the universe and your path forward.",
-        "love": "Healing after heartbreak. Hopeful energy for new love. Spiritual connection.",
-        "career": "Finding your true calling. Creative inspiration. Career aligned with purpose.",
-        "finance": "Financial hope after hardship. Generosity and trusting abundance."
+        "meaning": "After the break, the sky opens. The Star is hope, healing, and quiet purpose: the sense that you are being guided toward something true. It does not promise ease, but it restores the will to continue.",
+        "love": "Healing after heartbreak and openness to love again. A connection with spiritual depth.",
+        "career": "Inspiration returns. Move toward work that feels meaningful, even if the path is unconventional.",
+        "finance": "Hope after a hard season. Rebuild with generosity and a long view."
       },
       "reversed": {
-        "meaning": "Despair, lack of faith, discouragement, hopelessness, uninspired.",
-        "love": "Loss of hope in love. Feeling disconnected from partner.",
-        "career": "Lack of inspiration at work. Feeling your work lacks meaning.",
-        "finance": "Financial discouragement. Feeling hopeless about money."
+        "meaning": "The sky has clouded over. Reversed, the Star is doubt, discouragement, and disconnection from purpose. Hope is not gone; it is simply behind the weather. Look for one small light.",
+        "love": "Loss of hope or feeling unseen in love. Reconnect with what you actually want.",
+        "career": "Inspiration feels absent or the work feels meaningless. Rest and look for one source of meaning.",
+        "finance": "Discouragement about money. Small, consistent steps rebuild trust."
       },
       "element": "Air",
       "astrological": "Aquarius",
@@ -409,16 +410,16 @@
       "arcana": "Major",
       "keywords": ["illusion", "fear", "uncertainty", "subconscious", "intuition"],
       "upright": {
-        "meaning": "Illusion, fear, anxiety, subconscious, uncertainty. Things are not as they seem. Trust your intuition but beware of deception and delusion.",
-        "love": "Uncertainty in love. Hidden truths or deception. Trust your instincts.",
-        "career": "Workplace confusion. Hidden agendas or unclear job security.",
-        "finance": "Financial uncertainty. Hidden fees or unclear investment situations."
+        "meaning": "Nothing is fully lit. The Moon is uncertainty, dreams, and the subconscious projecting shapes onto the dark. Not everything you fear is real, and not everything you hope is true. Move slowly and trust your body's signals.",
+        "love": "Uncertainty, mixed signals, or hidden feelings. Do not build a relationship on a shadow.",
+        "career": "Confusion, hidden agendas, or unclear security. Gather facts before you decide.",
+        "finance": "Unclear terms or anxiety distorting the numbers. Wait for daylight before acting."
       },
       "reversed": {
-        "meaning": "Releasing fear, clarity emerging, understanding, overcoming anxiety.",
-        "love": "Truth coming to light in relationships. Releasing fears about love.",
-        "career": "Clarity emerging at work. Overcoming workplace anxiety.",
-        "finance": "Money fears subsiding. Clarity in financial matters."
+        "meaning": "The fog begins to lift. Reversed, the Moon is clarity after confusion: fears named, truths surfacing, and the relief of seeing what was always there. The anxiety loses its authority.",
+        "love": "Truth comes to light and fear loses its grip. Talk about what was hidden.",
+        "career": "Clarity returns at work. The ambiguity resolves enough to act.",
+        "finance": "Money fears settle as facts replace projection. Review the real numbers."
       },
       "element": "Water",
       "astrological": "Pisces",
@@ -431,16 +432,16 @@
       "arcana": "Major",
       "keywords": ["joy", "success", "vitality", "celebration", "confidence"],
       "upright": {
-        "meaning": "Joy, success, vitality, celebration, confidence, achievement. The Sun is one of the most positive cards — happiness, success, and fulfillment await.",
-        "love": "Joyful relationship. Celebration of love. Confidence in partnership.",
-        "career": "Career success and recognition. Achieving goals with confidence.",
-        "finance": "Financial success and prosperity. Abundant energy."
+        "meaning": "Full light, nothing hidden. The Sun is joy, vitality, and earned success: the relief of being able to be seen exactly as you are. Warmth here is not luck alone; it is the reward for honesty and effort.",
+        "love": "Open, joyful connection. Being loved without having to perform.",
+        "career": "Recognition and success. Your work is visible and valued.",
+        "finance": "Prosperity and the confidence to enjoy it. Share the warmth."
       },
       "reversed": {
-        "meaning": "Temporary setback, lack of joy, clouded optimism, negativity.",
-        "love": "Relationship happiness blocked. Inner child wounds affecting love.",
-        "career": "Career disappointment. Success delayed but not denied.",
-        "finance": "Temporary financial setback. Optimism returning."
+        "meaning": "The sun is behind a cloud. Reversed, the Sun shows a temporary setback, dimmed confidence, or joy that feels out of reach. The light has not gone; you are simply looking the wrong way.",
+        "love": "Happiness feels blocked or old wounds dim the present. Let yourself be delighted again.",
+        "career": "Success delayed rather than denied. Keep going and do not shrink.",
+        "finance": "A temporary dip. Optimism returns when you take one practical step."
       },
       "element": "Fire",
       "astrological": "Sun",
@@ -453,16 +454,16 @@
       "arcana": "Major",
       "keywords": ["judgement", "rebirth", "inner calling", "accountability", "absolution"],
       "upright": {
-        "meaning": "Judgement, rebirth, inner calling, absolution, evaluation. A moment of reckoning — be honest with yourself and answer your inner calling.",
-        "love": "Relationship evaluation. Renewal of vows or recommitting to love.",
-        "career": "Career calling. A major evaluation of professional direction.",
-        "finance": "Financial judgment. Reviewing past money decisions and making better choices."
+        "meaning": "A call you cannot unhear. Judgement is awakening, reckoning, and the honest review of a life. It asks you to answer what you have been avoiding and to forgive yourself enough to move. The verdict is not punishment; it is direction.",
+        "love": "A relationship reckoning or renewal. Be honest about the past so the future can be real.",
+        "career": "A calling or major evaluation of your direction. Answer what genuinely pulls you.",
+        "finance": "Review past money decisions without shame. Learn, forgive, and choose differently."
       },
       "reversed": {
-        "meaning": "Self-doubt, harsh self-judgment, refusing to learn from past, ignoring calling.",
-        "love": "Holding onto past relationship guilt. Refusing to forgive yourself or partner.",
-        "career": "Ignoring your true career calling. Fear of change.",
-        "finance": "Repeating the same money mistakes. Self-sabotage."
+        "meaning": "The call is being ignored, or self-judgment has become a cage. Reversed, Judgement warns of refusing to learn from the past, harsh inner criticism, and staying asleep to what you know.",
+        "love": "Refusing to forgive or to face relationship patterns. Self-judgment keeps love at a distance.",
+        "career": "Ignoring your real calling out of fear. The dissatisfaction is a signal, not a flaw.",
+        "finance": "Repeating the same money mistakes. Forgive the past, then change one behavior."
       },
       "element": "Fire",
       "astrological": "Pluto",
@@ -475,16 +476,16 @@
       "arcana": "Major",
       "keywords": ["completion", "accomplishment", "fulfillment", "wholeness", "travel"],
       "upright": {
-        "meaning": "Completion, accomplishment, fulfillment, wholeness, integration. A major cycle ends successfully. You've reached your goal — celebrate and prepare for the next journey.",
-        "love": "Soulmate energy. Complete and fulfilling partnership. Relationship milestone.",
-        "career": "Major career achievement. Project completion. Global recognition.",
-        "finance": "Financial completion. Goals achieved. Cycle of prosperity closing successfully."
+        "meaning": "A cycle closes whole. The World is completion, integration, and the quiet joy of having arrived somewhere real. Celebrate the ending fully; the next journey begins from a more complete self.",
+        "love": "A fulfilling partnership or a relationship milestone. Wholeness shared, not borrowed.",
+        "career": "A major achievement or project completed. Recognition that matches the effort.",
+        "finance": "A financial goal reached and a cycle closed well. Pause before the next ambition."
       },
       "reversed": {
-        "meaning": "Incompletion, delays, stagnation, shortcuts, lack of closure.",
-        "love": "Relationship not ready for commitment. Delays in partnership goals.",
-        "career": "Stalled career progress. Project not reaching completion.",
-        "finance": "Delayed financial goals. Incomplete financial plans."
+        "meaning": "Almost, but not quite. Reversed, the World shows incompletion, delays, and the frustration of a cycle that will not close. Something is being skipped or avoided; finish it properly.",
+        "love": "Commitment delayed or a relationship that has not reached its natural next stage. Do not rush the ending.",
+        "career": "A project stalls near completion or recognition is withheld. Close the loose ends.",
+        "finance": "Goals delayed by an incomplete plan. Finish the foundation before expanding."
       },
       "element": "Earth",
       "astrological": "Saturn",
