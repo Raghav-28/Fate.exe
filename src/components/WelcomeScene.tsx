@@ -58,6 +58,14 @@ export function WelcomeScene({ onBegin, history }: { onBegin: () => void; histor
         >
           Begin reading
         </motion.button>
+        <motion.p
+          className="welcome-meta"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: reduced ? 0.2 : 0.7, delay: reduced ? 0.1 : 1.65 }}
+        >
+          A full 78-card Rider–Waite deck
+        </motion.p>
         <HistoryNote names={history} />
       </div>
     </motion.section>
