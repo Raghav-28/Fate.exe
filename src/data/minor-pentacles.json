@@ -1,0 +1,324 @@
+[
+  {
+    "id": 64,
+    "name": "Ace of Pentacles",
+    "number": 1,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Ace",
+    "keywords": ["opportunity", "prosperity", "manifestation", "security", "potential"],
+    "upright": {
+      "meaning": "A tangible opportunity is being placed in your hands. The Ace of Pentacles is a new job, a financial opening, or the first real step toward security. Plant the seed and tend it; potential is not the same as harvest.",
+      "love": "A grounded new beginning or a relationship with real-world potential. Build slowly and honestly.",
+      "career": "A job offer, client, or practical opportunity. Take the first step and prove the value.",
+      "finance": "A new income source or investment seed. Start small and keep records."
+    },
+    "reversed": {
+      "meaning": "The opportunity is missed, delayed, or approached without a plan. Scarcity thinking can make you reject the seed before it grows.",
+      "love": "A connection that stays theoretical or a fear of building something real. Ask what you are waiting for.",
+      "career": "A practical opportunity slips or is poorly planned. Recheck the terms and the timing.",
+      "finance": "A missed financial chance or a plan built on wishful thinking. Get the numbers right."
+    },
+    "element": "Earth",
+    "astrological": "Root of Earth"
+  },
+  {
+    "id": 65,
+    "name": "Two of Pentacles",
+    "number": 2,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Two",
+    "keywords": ["balance", "adaptability", "juggling", "priorities", "flexibility"],
+    "upright": {
+      "meaning": "You are keeping several things in motion and somehow making it work. The Two of Pentacles is flexible balance: juggling money, time, and obligations with good humor. Adaptability is the skill of the moment.",
+      "love": "Balancing a relationship with the rest of your life. Negotiate time before resentment builds.",
+      "career": "Multiple projects or roles need your attention. Prioritize and drop what is not essential.",
+      "finance": "Juggling expenses or income streams. A clear budget keeps the dance from becoming a fall."
+    },
+    "reversed": {
+      "meaning": "The juggling has become chaos. Too many commitments, disorganization, or a financial picture that no longer balances.",
+      "love": "Time and energy are spread too thin. Someone important is getting the leftovers.",
+      "career": "Overcommitment or dropped responsibilities. Cut the list down to what you can do well.",
+      "finance": "Late payments, disorganized accounts, or relying on one thing to fix another. Stabilize the basics."
+    },
+    "element": "Earth",
+    "astrological": "Jupiter in Capricorn"
+  },
+  {
+    "id": 66,
+    "name": "Three of Pentacles",
+    "number": 3,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Three",
+    "keywords": ["collaboration", "craftsmanship", "teamwork", "skill", "recognition"],
+    "upright": {
+      "meaning": "Good work is built with other people. The Three of Pentacles is collaboration, craftsmanship, and the recognition that comes from doing the job well. Bring your skill to the table and respect everyone else's.",
+      "love": "Building a relationship with effort and shared goals. Everyday teamwork matters more than grand gestures.",
+      "career": "A collaborative project, mentorship, or recognition for your craft. Show your work and listen.",
+      "finance": "A sound plan built with expert input. Pay for good advice when it saves you from an expensive mistake."
+    },
+    "reversed": {
+      "meaning": "The collaboration is not working: unclear roles, uneven effort, or work that is rushed rather than crafted.",
+      "love": "One person is doing all the building or a partner will not meet you at the table. Rebalance the effort.",
+      "career": "Poor teamwork, lack of skill, or credit not matching contribution. Clarify expectations.",
+      "finance": "A poorly coordinated plan or unreliable advice. Double-check the professionals you trust."
+    },
+    "element": "Earth",
+    "astrological": "Mars in Capricorn"
+  },
+  {
+    "id": 67,
+    "name": "Four of Pentacles",
+    "number": 4,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Four",
+    "keywords": ["security", "control", "saving", "possessiveness", "boundaries"],
+    "upright": {
+      "meaning": "You are holding on tightly to what you have. The Four of Pentacles is security, saving, and healthy boundaries, but also the risk of turning protection into possessiveness. Safety is meant to support life, not replace it.",
+      "love": "Wanting stability or control in a relationship. Security is good; gripping too hard is not.",
+      "career": "Protecting your position or resources. Keep your boundaries without shutting out collaboration.",
+      "finance": "Saving and cautious management. A solid base is wise; hoarding is not the same as security."
+    },
+    "reversed": {
+      "meaning": "The grip loosens, for better or worse. Generosity and release, or financial insecurity and loss of control.",
+      "love": "Letting go of control or, alternatively, a relationship strained by possessiveness. Choose openness.",
+      "career": "Releasing a role or sharing credit. Check that you are not giving away your leverage.",
+      "finance": "Spending freely or losing control of savings. Decide which direction you actually want."
+    },
+    "element": "Earth",
+    "astrological": "Sun in Capricorn"
+  },
+  {
+    "id": 68,
+    "name": "Five of Pentacles",
+    "number": 5,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Five",
+    "keywords": ["hardship", "scarcity", "isolation", "loss", "support"],
+    "upright": {
+      "meaning": "A season of scarcity, exclusion, or feeling left outside in the cold. The Five of Pentacles is real hardship, but the lit window is part of the card too. Help exists; the hardest step is asking for it.",
+      "love": "Feeling unworthy of love or isolated within a relationship. Let someone see the need.",
+      "career": "Job insecurity, rejection, or feeling undervalued. Look for the support you may be overlooking.",
+      "finance": "A tight financial period. Use available resources and avoid shame-driven decisions."
+    },
+    "reversed": {
+      "meaning": "The hardship begins to lift. Help arrives, recovery starts, and the feeling of isolation gives way to connection.",
+      "love": "Healing after feeling unlovable or reconnecting after distance. Let yourself receive care.",
+      "career": "Recovery after a setback or a new source of support. Keep rebuilding.",
+      "finance": "Financial recovery is underway. Stay with the plan that got you through."
+    },
+    "element": "Earth",
+    "astrological": "Mercury in Taurus"
+  },
+  {
+    "id": 69,
+    "name": "Six of Pentacles",
+    "number": 6,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Six",
+    "keywords": ["generosity", "charity", "balance", "support", "reciprocity"],
+    "upright": {
+      "meaning": "Giving and receiving are meant to flow. The Six of Pentacles is generosity, fair support, and the balance of power in helping others. True charity respects the dignity of the person receiving it.",
+      "love": "Mutual care or a relationship where support moves in both directions. Watch for imbalance.",
+      "career": "Mentorship, fair pay, or a workplace that supports its people. Ask whether the exchange is equitable.",
+      "finance": "A loan, gift, or fair settlement. Be clear about terms and expectations."
+    },
+    "reversed": {
+      "meaning": "The exchange is unequal. Strings attached, power used through money, or help that creates dependence.",
+      "love": "One partner gives materially while the other gives nothing, or generosity is used as leverage. Name the imbalance.",
+      "career": "Unfair pay, credit taken, or support with hidden conditions. Document the arrangement.",
+      "finance": "Debt, unequal contributions, or a loan that damages the relationship. Put it in writing."
+    },
+    "element": "Earth",
+    "astrological": "Moon in Taurus"
+  },
+  {
+    "id": 70,
+    "name": "Seven of Pentacles",
+    "number": 7,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Seven",
+    "keywords": ["patience", "investment", "assessment", "perseverance", "growth"],
+    "upright": {
+      "meaning": "You have planted and tended; now comes the assessing. The Seven of Pentacles is patience, long-term investment, and the honest question of whether the effort is producing what you hoped. Growth is rarely linear.",
+      "love": "A relationship that is growing slowly. Assess whether the effort is mutual, not just whether you are tired.",
+      "career": "A long project reaches an evaluation point. Review the results before adding more effort.",
+      "finance": "An investment needs time. Check the fundamentals rather than the daily noise."
+    },
+    "reversed": {
+      "meaning": "Impatience or misplaced effort. You are either harvesting too early or pouring time into something that is not growing.",
+      "love": "Frustration with a relationship's pace or investing in someone who is not meeting you. Reassess honestly.",
+      "career": "A project is not delivering, or you are avoiding the evaluation. Stop and measure.",
+      "finance": "A poor investment or unrealistic timeline. Cut the loss or change the plan."
+    },
+    "element": "Earth",
+    "astrological": "Saturn in Taurus"
+  },
+  {
+    "id": 71,
+    "name": "Eight of Pentacles",
+    "number": 8,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Eight",
+    "keywords": ["mastery", "diligence", "skill", "craft", "dedication"],
+    "upright": {
+      "meaning": "Deliberate practice is the theme. The Eight of Pentacles is the quiet satisfaction of getting better at something through repetition. Mastery is built in ordinary hours, not dramatic leaps.",
+      "love": "Putting consistent effort into a relationship. Small daily care compounds.",
+      "career": "Skill development, training, or focused work. Do the unglamorous reps.",
+      "finance": "Disciplined saving or learning a valuable financial skill. Consistency beats intensity."
+    },
+    "reversed": {
+      "meaning": "The work has become mechanical, or perfectionism is blocking completion. Effort without attention is just motion.",
+      "love": "Going through the motions or demanding flawlessness from a partner. Reconnect with the point of the effort.",
+      "career": "Rushed work, lack of focus, or perfectionism. Aim for excellent and finished.",
+      "finance": "A get-rich-quick shortcut or obsessive optimization. Return to sustainable habits."
+    },
+    "element": "Earth",
+    "astrological": "Sun in Virgo"
+  },
+  {
+    "id": 72,
+    "name": "Nine of Pentacles",
+    "number": 9,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Nine",
+    "keywords": ["independence", "abundance", "self-sufficiency", "comfort", "discipline"],
+    "upright": {
+      "meaning": "You have built a life you can stand in. The Nine of Pentacles is self-sufficiency, earned comfort, and the quiet pleasure of independence. Enjoy what you have made; you do not need to apologize for it.",
+      "love": "A healthy relationship between two whole people. Independence makes intimacy stronger, not weaker.",
+      "career": "Professional independence, a solo venture, or the reward of sustained discipline. Own your success.",
+      "finance": "Financial independence and the freedom to choose. Keep the habits that created it."
+    },
+    "reversed": {
+      "meaning": "Independence has become isolation, or comfort is built on overwork and appearances. The garden looks lovely; the gardener is exhausted.",
+      "love": "Fear of dependence or a partner who keeps you at a distance. Let people close without losing yourself.",
+      "career": "Overwork, superficial success, or a business that owns you. Redefine what enough means.",
+      "finance": "Lifestyle inflation or financial dependence disguised as freedom. Recheck the foundation."
+    },
+    "element": "Earth",
+    "astrological": "Venus in Virgo"
+  },
+  {
+    "id": 73,
+    "name": "Ten of Pentacles",
+    "number": 10,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Ten",
+    "keywords": ["legacy", "wealth", "family", "security", "inheritance"],
+    "upright": {
+      "meaning": "Wealth that outlasts a single season. The Ten of Pentacles is legacy, family security, and the long view of what you are building for people beyond yourself. Abundance is most meaningful when it is shared.",
+      "love": "A stable partnership with long-term potential, family acceptance, or the sense of building a life together. Think in decades.",
+      "career": "Long-term success, a family business, or a professional legacy. Build systems that last.",
+      "finance": "Inheritance, property, or lasting financial security. Plan for the generation after you."
+    },
+    "reversed": {
+      "meaning": "The legacy is unstable. Family disputes, financial loss, or a foundation that looks solid but is not.",
+      "love": "Family conflict or a relationship strained by money and expectations. Separate love from inheritance.",
+      "career": "A family business conflict or short-term thinking undermining long-term success. Clarify roles.",
+      "finance": "A financial setback or a disputed inheritance. Get professional advice and document everything."
+    },
+    "element": "Earth",
+    "astrological": "Mercury in Virgo"
+  },
+  {
+    "id": 74,
+    "name": "Page of Pentacles",
+    "number": 11,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Page",
+    "keywords": ["study", "opportunity", "ambition", "practicality", "beginning"],
+    "upright": {
+      "meaning": "A practical new beginning, approached with curiosity and care. The Page of Pentacles is the student of the material world: learning a skill, starting a plan, or taking a first serious step toward a goal.",
+      "love": "A grounded new connection or a relationship worth building slowly. Show up consistently.",
+      "career": "A traineeship, course, or entry-level opportunity. Learn the fundamentals well.",
+      "finance": "A first budget, savings plan, or small investment. Start and keep it simple."
+    },
+    "reversed": {
+      "meaning": "The plan stays in the notebook. Procrastination, lack of focus, or an opportunity not taken seriously.",
+      "love": "A connection that never becomes concrete or fear of putting in real effort. Decide whether you want it.",
+      "career": "Missed training, poor follow-through, or unrealistic expectations about quick success. Do the basics.",
+      "finance": "A financial plan abandoned or a purchase made without research. Return to the spreadsheet."
+    },
+    "element": "Earth",
+    "astrological": "Earth of Earth"
+  },
+  {
+    "id": 75,
+    "name": "Knight of Pentacles",
+    "number": 12,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Knight",
+    "keywords": ["diligence", "reliability", "routine", "patience", "hard work"],
+    "upright": {
+      "meaning": "The Knight of Pentacles moves slowly and does not stop. He is reliable, methodical, and unglamorous in the best way. Progress here comes from routine and follow-through, not bursts of inspiration.",
+      "love": "A steady, dependable partner who shows love through actions. Do not mistake calm for disinterest.",
+      "career": "Consistent effort, a long project, or a reliable colleague. Keep showing up.",
+      "finance": "Slow, steady financial progress. Boring habits build real security."
+    },
+    "reversed": {
+      "meaning": "The routine has become a rut. Stagnation, stubbornness, or work without any sense of purpose.",
+      "love": "A relationship that has gone flat from neglect or a partner who will not adapt. Change one small habit.",
+      "career": "Stagnation, laziness, or refusing to update how you work. Add one new input.",
+      "finance": "Financial inertia or stubbornly repeating a failing plan. Reassess."
+    },
+    "element": "Earth",
+    "astrological": "Fire of Earth"
+  },
+  {
+    "id": 76,
+    "name": "Queen of Pentacles",
+    "number": 13,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "Queen",
+    "keywords": ["nurturing", "practicality", "resourcefulness", "security", "comfort"],
+    "upright": {
+      "meaning": "The Queen of Pentacles makes life work. She is nurturing, resourceful, and grounded, able to create comfort and security for herself and others without losing her own footing. Care is practical here.",
+      "love": "A warm, dependable partnership where love is shown through care and shared responsibility. Tend the everyday.",
+      "career": "A capable leader or a role that blends care with practical skill. Your reliability is valuable.",
+      "finance": "Wise management of household or business resources. Generosity with a solid plan behind it."
+    },
+    "reversed": {
+      "meaning": "Care has become smothering, or self-neglect is hiding behind caretaking. The home may look fine while the queen is depleted.",
+      "love": "Codependency, over-functioning, or a partner who will not share the load. Rebalance the care.",
+      "career": "Workaholism, overgiving, or blurred boundaries. Protect your time.",
+      "finance": "Financial imbalance from caring for everyone else first. Put your own oxygen mask on."
+    },
+    "element": "Earth",
+    "astrological": "Water of Earth"
+  },
+  {
+    "id": 77,
+    "name": "King of Pentacles",
+    "number": 14,
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "rank": "King",
+    "keywords": ["abundance", "leadership", "stability", "success", "business"],
+    "upright": {
+      "meaning": "The King of Pentacles is the builder who has turned effort into lasting abundance. He is stable, generous, and practical, a leader who understands that real wealth includes responsibility. Success here is meant to be stewarded.",
+      "love": "A secure, committed partnership with a partner who follows through. Stability is the love language.",
+      "career": "Business leadership, financial success, or a role with real authority. Build something that lasts.",
+      "finance": "Strong financial management and long-term prosperity. Invest in what you can maintain."
+    },
+    "reversed": {
+      "meaning": "Abundance turns into greed, control, or stubbornness. The King reversed measures everything by what it is worth on paper.",
+      "love": "A partner who prioritizes money or control over connection. Ask what is actually being valued.",
+      "career": "Poor management, greed, or resistance to new ideas. Lead with more than the bottom line.",
+      "finance": "Materialism, risky expansion, or refusing to adapt. Reconnect money to purpose."
+    },
+    "element": "Earth",
+    "astrological": "Air of Earth"
+  }
+]

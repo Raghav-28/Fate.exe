@@ -1,0 +1,324 @@
+[
+  {
+    "id": 36,
+    "name": "Ace of Cups",
+    "number": 1,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Ace",
+    "keywords": ["love", "emotion", "intuition", "compassion", "new beginning"],
+    "upright": {
+      "meaning": "An open heart and an overflowing cup. The Ace of Cups is a new emotional beginning: love, compassion, creative feeling, or a spiritual yes. Receive what is being offered before you rush to give it away.",
+      "love": "New love or a renewed emotional openness. A connection that feels safe enough to be vulnerable in.",
+      "career": "Work that feeds you emotionally or a supportive new beginning. Let purpose matter as much as prestige.",
+      "finance": "Generosity and emotional security around money. Give from abundance, not to earn love."
+    },
+    "reversed": {
+      "meaning": "The cup is turned over: blocked feeling, emotional emptiness, or love withheld from yourself. You cannot pour from a vessel you refuse to fill.",
+      "love": "Feeling closed off or giving more than you receive. Self-care is the first repair.",
+      "career": "Emotional disconnection from work or a creative block. Find one honest reason to care again.",
+      "finance": "Emotional spending or scarcity thinking. Separate what you need from what you hope money will prove."
+    },
+    "element": "Water",
+    "astrological": "Root of Water"
+  },
+  {
+    "id": 37,
+    "name": "Two of Cups",
+    "number": 2,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Two",
+    "keywords": ["partnership", "connection", "attraction", "harmony", "union"],
+    "upright": {
+      "meaning": "A meeting of equals. The Two of Cups is mutual attraction, partnership, and the relief of being truly seen by another person. It can be romantic, platonic, or professional, but it is always reciprocal.",
+      "love": "A strong mutual connection, reconciliation, or a relationship deepening into real partnership. Say what you feel.",
+      "career": "A productive partnership, mentor match, or collaborative offer. Choose people who meet you halfway.",
+      "finance": "A joint financial decision or shared resource. Make sure the terms feel fair to both sides."
+    },
+    "reversed": {
+      "meaning": "The balance is off: one person gives more, trust is broken, or a partnership is not as equal as it looks.",
+      "love": "Mismatched effort, a breakup, or a relationship that needs honest renegotiation. Do not confuse intensity with mutuality.",
+      "career": "A partnership turns one-sided or communication breaks down. Revisit the agreement.",
+      "finance": "Unequal financial contributions or a disagreement over shared money. Put the terms in writing."
+    },
+    "element": "Water",
+    "astrological": "Venus in Cancer"
+  },
+  {
+    "id": 38,
+    "name": "Three of Cups",
+    "number": 3,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Three",
+    "keywords": ["friendship", "celebration", "community", "joy", "support"],
+    "upright": {
+      "meaning": "Shared joy and genuine support. The Three of Cups celebrates friendship, chosen family, and the pleasure of marking a moment together. Let yourself be lifted by people who are glad you exist.",
+      "love": "A relationship that fits into your friendships, or love arriving through your social circle. Joy is part of the bond.",
+      "career": "Team celebration, a supportive network, or a collaborative win. Credit everyone who helped.",
+      "finance": "Shared expenses or a group investment. Keep the generosity and the receipts."
+    },
+    "reversed": {
+      "meaning": "The celebration becomes escape, gossip, or a group dynamic that excludes rather than includes. Too much of a good thing can thin the joy.",
+      "love": "Third-party interference, jealousy, or a relationship that has lost its fun. Reconnect away from the crowd.",
+      "career": "Gossip, cliques, or a team that celebrates the wrong things. Keep your boundaries.",
+      "finance": "Overspending on social life or being pressured by group spending. Decide what you can actually afford."
+    },
+    "element": "Water",
+    "astrological": "Mercury in Cancer"
+  },
+  {
+    "id": 39,
+    "name": "Four of Cups",
+    "number": 4,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Four",
+    "keywords": ["apathy", "contemplation", "discontent", "opportunity", "withdrawal"],
+    "upright": {
+      "meaning": "You are looking inward and may be missing what is being offered. The Four of Cups is boredom, contemplation, or emotional withdrawal. The fourth cup is there; the question is whether you are willing to see it.",
+      "love": "Emotional distance or taking a partner for granted. Ask what you actually want before the silence hardens.",
+      "career": "Disengagement or the feeling that nothing satisfies you. A new option may already be asking for attention.",
+      "finance": "Financial apathy or neglecting an opportunity out of fatigue. Review what is available with fresh eyes."
+    },
+    "reversed": {
+      "meaning": "The withdrawal ends. You are ready to accept an offer, re-engage, or see a situation with new interest.",
+      "love": "Reconnecting with a partner or becoming open to love again. The haze is lifting.",
+      "career": "Renewed motivation or a missed opportunity returning. Say yes before you talk yourself out of it.",
+      "finance": "New energy for money matters. Start with one practical action."
+    },
+    "element": "Water",
+    "astrological": "Moon in Cancer"
+  },
+  {
+    "id": 40,
+    "name": "Five of Cups",
+    "number": 5,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Five",
+    "keywords": ["loss", "grief", "regret", "disappointment", "healing"],
+    "upright": {
+      "meaning": "Grief is real and deserves its moment. The Five of Cups is loss, regret, and the way sorrow narrows attention to what has spilled. Two cups still stand behind you; healing begins when you turn around.",
+      "love": "Heartbreak, disappointment, or mourning a version of a relationship that has ended. Let yourself feel it without deciding that love is over.",
+      "career": "A setback or a role you did not get. Acknowledge the loss, then look for what remains intact.",
+      "finance": "A financial loss or regret over a past decision. Do not let one mistake become a spending spiral."
+    },
+    "reversed": {
+      "meaning": "The first turn toward healing: acceptance, forgiveness, and the decision to stop rehearsing what cannot be changed.",
+      "love": "Moving on, forgiving yourself or a partner, and letting hope return. You do not have to rush.",
+      "career": "Recovery after a setback and renewed perspective. Use the lesson without replaying the failure.",
+      "finance": "A financial wound begins to close. Build one small, sustainable habit."
+    },
+    "element": "Water",
+    "astrological": "Mars in Scorpio"
+  },
+  {
+    "id": 41,
+    "name": "Six of Cups",
+    "number": 6,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Six",
+    "keywords": ["nostalgia", "childhood", "reunion", "innocence", "memory"],
+    "upright": {
+      "meaning": "The past returns with a gentle knock. The Six of Cups is nostalgia, childhood innocence, reunion, and the warmth of an old memory. Enjoy it without trying to live there.",
+      "love": "A reunion, a childhood friend, or love that feels simple and familiar. Tenderness is a strength.",
+      "career": "Reconnecting with an old colleague or returning to a craft you loved. Past experience is an asset.",
+      "finance": "Support from family or a financial matter tied to the past. Nostalgia is not a purchasing strategy."
+    },
+    "reversed": {
+      "meaning": "The past has become a hiding place. Idealized memory is competing with the life actually in front of you.",
+      "love": "Comparing a partner to an old flame or refusing to move on. The past cannot be lived in.",
+      "career": "Stuck in how things used to be or unwilling to update your skills. Honor the past without clinging to it.",
+      "finance": "Impulse spending on nostalgia or old obligations. Check what you are really trying to restore."
+    },
+    "element": "Water",
+    "astrological": "Sun in Scorpio"
+  },
+  {
+    "id": 42,
+    "name": "Seven of Cups",
+    "number": 7,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Seven",
+    "keywords": ["choices", "illusion", "fantasy", "options", "discernment"],
+    "upright": {
+      "meaning": "Many possibilities shimmer in front of you, but not all of them are real. The Seven of Cups is fantasy, temptation, and the paralysis of too many options. Choose with your feet, not only your daydreams.",
+      "love": "Idealizing someone or juggling unclear options. Ask what the actual relationship is, not what it could become.",
+      "career": "Too many directions or a shiny offer with hidden costs. Research before you leap.",
+      "finance": "Unrealistic expectations or get-rich-quick schemes. If it is too good to be true, slow down."
+    },
+    "reversed": {
+      "meaning": "Clarity cuts through the haze. You are ready to choose, discard illusions, and commit to one real path.",
+      "love": "Seeing a person or situation clearly and deciding accordingly. The fantasy loses its grip.",
+      "career": "Focus returns and a decision becomes possible. Narrow the list to what you can actually pursue.",
+      "finance": "A realistic plan replaces wishful thinking. Cut the investments you know are fantasy."
+    },
+    "element": "Water",
+    "astrological": "Venus in Scorpio"
+  },
+  {
+    "id": 43,
+    "name": "Eight of Cups",
+    "number": 8,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Eight",
+    "keywords": ["walking away", "transition", "seeking meaning", "release", "departure"],
+    "upright": {
+      "meaning": "You are leaving something that no longer fulfills you, even if it looks fine from the outside. The Eight of Cups is the mature decision to walk toward meaning rather than stay for appearances.",
+      "love": "Leaving a relationship that has become empty, or needing space to find yourself. Honesty is kinder than drifting.",
+      "career": "Leaving a role or path that no longer fits. The right move may not be dramatic, just necessary.",
+      "finance": "Walking away from a bad investment or a draining obligation. Cut the loss with intention."
+    },
+    "reversed": {
+      "meaning": "You know you should go, but you stay. Fear of the unknown, guilt, or hope keeps you circling the same empty cup.",
+      "love": "Staying in an unfulfilling relationship out of fear or obligation. Ask what you are actually waiting for.",
+      "career": "Returning to a role you outgrew or refusing to make the necessary exit. Clarity is not the problem; courage is.",
+      "finance": "Holding on to a losing position or a sunk cost. The money already spent is not a reason to keep going."
+    },
+    "element": "Water",
+    "astrological": "Saturn in Pisces"
+  },
+  {
+    "id": 44,
+    "name": "Nine of Cups",
+    "number": 9,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Nine",
+    "keywords": ["contentment", "satisfaction", "gratitude", "pleasure", "wish"],
+    "upright": {
+      "meaning": "The wish is granted, or at least the table is full. The Nine of Cups is satisfaction, comfort, and the pleasure of having enough. Let yourself enjoy it without immediately asking what is missing.",
+      "love": "Emotional fulfillment and a relationship that feels good day to day. Appreciation keeps it alive.",
+      "career": "A goal reached or a comfortable professional season. Enjoy the result before setting the next target.",
+      "finance": "Financial comfort and the ability to treat yourself. Gratitude and moderation can coexist."
+    },
+    "reversed": {
+      "meaning": "The wish came true but did not satisfy, or pleasure has become a way to avoid something deeper. The cup is full of what you thought you wanted.",
+      "love": "Complacency or using a relationship to fill a void. Look for connection rather than reassurance.",
+      "career": "Success that feels hollow or comfort that has turned into stagnation. Ask what would actually be meaningful.",
+      "finance": "Overindulgence or lifestyle inflation. Notice when enough stops feeling like enough."
+    },
+    "element": "Water",
+    "astrological": "Jupiter in Pisces"
+  },
+  {
+    "id": 45,
+    "name": "Ten of Cups",
+    "number": 10,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Ten",
+    "keywords": ["fulfillment", "family", "harmony", "belonging", "happiness"],
+    "upright": {
+      "meaning": "Emotional completion in the shape of home. The Ten of Cups is family harmony, lasting love, and the ordinary happiness of belonging. The rainbow is not perfect; it is shared.",
+      "love": "A deeply fulfilling relationship, family milestone, or the feeling of coming home to each other. Protect the ordinary moments.",
+      "career": "A supportive work culture or a project that aligns with your values. Success is sweeter when shared.",
+      "finance": "Security for the people who matter. Use resources in ways that support the life you actually want."
+    },
+    "reversed": {
+      "meaning": "The picture of harmony does not match the lived reality. Family tension, unrealistic ideals, or a home that needs honest repair.",
+      "love": "Relationship strain, family disapproval, or the pressure to perform happiness. Tell the truth kindly.",
+      "career": "A team that looks harmonious but leaks trust. Address the conflict directly.",
+      "finance": "Family money conflicts or overextending for appearances. Rebuild from shared priorities."
+    },
+    "element": "Water",
+    "astrological": "Mars in Pisces"
+  },
+  {
+    "id": 46,
+    "name": "Page of Cups",
+    "number": 11,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Page",
+    "keywords": ["curiosity", "intuition", "creativity", "openness", "message"],
+    "upright": {
+      "meaning": "A tender, curious opening. The Page of Cups is emotional freshness, creative play, and the willingness to be surprised. An unexpected message or feeling may ask for your attention.",
+      "love": "A sweet new connection or a softer phase in an existing one. Let yourself be a little awkward and sincere.",
+      "career": "A creative idea or encouraging news. Follow the interest before you judge its usefulness.",
+      "finance": "A small, positive financial opportunity. Learn the basics before scaling."
+    },
+    "reversed": {
+      "meaning": "Emotional immaturity, insecurity, or creative block. The feeling is there but you are hiding it behind irony or avoidance.",
+      "love": "Mixed signals, neediness, or fear of being seen. Say the simple thing directly.",
+      "career": "A creative project stalls or a message gets misunderstood. Slow down and clarify.",
+      "finance": "Emotional spending or a too-good-to-be-true offer. Ask an experienced person for a second look."
+    },
+    "element": "Water",
+    "astrological": "Earth of Water"
+  },
+  {
+    "id": 47,
+    "name": "Knight of Cups",
+    "number": 12,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Knight",
+    "keywords": ["romance", "charm", "imagination", "idealism", "invitation"],
+    "upright": {
+      "meaning": "The Knight of Cups rides in with an invitation, a romantic gesture, or a creative proposal. He is charming and sincere, though sometimes more in love with the ideal than the ordinary day.",
+      "love": "Romance, courtship, or a heartfelt offer. Enjoy the gesture and look for steadiness beneath it.",
+      "career": "A creative offer or a role that calls to your values. Make sure charm is backed by follow-through.",
+      "finance": "An appealing financial proposal. Feel the excitement, then check the numbers."
+    },
+    "reversed": {
+      "meaning": "Charm without substance, moodiness, or a dream that keeps postponing reality. The ideal is outrunning the effort.",
+      "love": "Disappointment, emotional manipulation, or a partner who talks a beautiful game. Watch consistency.",
+      "career": "A creative idea with no execution or a colleague who overpromises. Hold the deadline.",
+      "finance": "An unrealistic offer or emotional investment. Get the terms in writing."
+    },
+    "element": "Water",
+    "astrological": "Fire of Water"
+  },
+  {
+    "id": 48,
+    "name": "Queen of Cups",
+    "number": 13,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "Queen",
+    "keywords": ["compassion", "intuition", "empathy", "nurturing", "emotional security"],
+    "upright": {
+      "meaning": "The Queen of Cups leads with empathy and a deep well of feeling. She is intuitive, nurturing, and able to hold another person's pain without losing her own center. Softness is her strength.",
+      "love": "Emotional intimacy, care, and intuitive understanding. Make room for both giving and receiving.",
+      "career": "Work that requires empathy, intuition, or care. Your emotional intelligence is a professional asset.",
+      "finance": "Financial decisions guided by values and care for others. Keep boundaries so generosity does not become depletion."
+    },
+    "reversed": {
+      "meaning": "The well is overflowing or being drained. Codependency, emotional manipulation, or losing yourself in someone else's feelings.",
+      "love": "Smothering, insecurity, or rescuing a partner at your own expense. Care for yourself too.",
+      "career": "Emotional burnout or blurred boundaries at work. Separate empathy from responsibility for everyone.",
+      "finance": "Lending money you cannot afford or spending to be needed. Protect your resources."
+    },
+    "element": "Water",
+    "astrological": "Water of Water"
+  },
+  {
+    "id": 49,
+    "name": "King of Cups",
+    "number": 14,
+    "arcana": "Minor",
+    "suit": "Cups",
+    "rank": "King",
+    "keywords": ["emotional balance", "wisdom", "diplomacy", "compassion", "stability"],
+    "upright": {
+      "meaning": "The King of Cups has mastered the sea without denying it. He is emotionally steady, diplomatic, and generous, able to feel deeply while staying calm enough to lead. Maturity here is not coldness.",
+      "love": "A stable, caring partner who can hold complexity. Emotional honesty without drama.",
+      "career": "Diplomatic leadership or a wise counselor. Stay calm in the storm and name what you feel.",
+      "finance": "Balanced and considered money management. Generosity with clear limits."
+    },
+    "reversed": {
+      "meaning": "Emotion is either being suppressed or used as a weapon. The King reversed can be manipulative, volatile, or so controlled that no one knows what he feels.",
+      "love": "Emotional manipulation, withdrawal, or a partner who keeps score. Demand honesty.",
+      "career": "A leader who uses mood as policy or hides behind calm. Protect your boundaries.",
+      "finance": "Financially driven by mood or control. Wait until the feeling settles."
+    },
+    "element": "Water",
+    "astrological": "Air of Water"
+  }
+]

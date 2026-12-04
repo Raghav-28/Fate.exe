@@ -1,0 +1,324 @@
+[
+  {
+    "id": 50,
+    "name": "Ace of Swords",
+    "number": 1,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Ace",
+    "keywords": ["clarity", "truth", "breakthrough", "intellect", "decision"],
+    "upright": {
+      "meaning": "A sharp moment of clarity cuts through the noise. The Ace of Swords is truth, a fresh idea, and the mental power to name what is really happening. Use the blade to open a path, not to wound.",
+      "love": "A necessary truth or a conversation that clears the air. Honesty is the gift here.",
+      "career": "A breakthrough idea, a decisive plan, or information that changes the game. Communicate it plainly.",
+      "finance": "Clarity about numbers, contracts, or priorities. Read the terms and trust the math."
+    },
+    "reversed": {
+      "meaning": "The mind is clouded by confusion, misinformation, or a judgment made too quickly. Do not mistake certainty for truth.",
+      "love": "Misunderstanding, harsh words, or a truth delivered without care. Clarify before you conclude.",
+      "career": "Poor information, a flawed plan, or a communication failure. Verify before acting.",
+      "finance": "A contract detail is missed or an assumption is wrong. Get a second opinion."
+    },
+    "element": "Air",
+    "astrological": "Root of Air"
+  },
+  {
+    "id": 51,
+    "name": "Two of Swords",
+    "number": 2,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Two",
+    "keywords": ["indecision", "stalemate", "avoidance", "balance", "choice"],
+    "upright": {
+      "meaning": "You are holding two competing truths and refusing to choose. The Two of Swords is stalemate, avoidance, and the temporary peace of not looking. The blindfold can come off when you are ready.",
+      "love": "Avoiding a difficult decision or refusing to see a partner clearly. Neutrality is not the same as safety.",
+      "career": "A decision is on hold or two options seem equally risky. Get the missing information.",
+      "finance": "Financial indecision or ignoring a problem. Open the statement."
+    },
+    "reversed": {
+      "meaning": "The deadlock breaks. Information surfaces, a choice is finally made, or the pressure becomes too much to ignore.",
+      "love": "The truth comes out and a decision follows. It may be uncomfortable, but it is movement.",
+      "career": "A stalemate resolves or a hidden factor emerges. Reassess with the new facts.",
+      "finance": "A financial decision can no longer be postponed. Face the numbers and choose."
+    },
+    "element": "Air",
+    "astrological": "Moon in Libra"
+  },
+  {
+    "id": 52,
+    "name": "Three of Swords",
+    "number": 3,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Three",
+    "keywords": ["heartbreak", "grief", "betrayal", "truth", "pain"],
+    "upright": {
+      "meaning": "A painful truth has landed. The Three of Swords is heartbreak, grief, betrayal, or the ache of a necessary honesty. The rain is part of healing; do not pretend the wound is not there.",
+      "love": "Heartbreak, a difficult separation, or words that cut deeply. Let the grief move through rather than harden.",
+      "career": "Criticism, a letdown, or a professional betrayal. Separate the sting from the useful lesson.",
+      "finance": "A financial loss or an unpleasant truth about money. Grieve the mistake, then make a plan."
+    },
+    "reversed": {
+      "meaning": "The wound begins to close. Forgiveness, release, and the slow return of trust are possible now.",
+      "love": "Healing after a breakup or repairing trust after honest pain. Do not rush the repair.",
+      "career": "Recovery from criticism or a professional setback. The worst of it is behind you.",
+      "finance": "Financial healing and a more honest relationship with money. Keep the lesson."
+    },
+    "element": "Air",
+    "astrological": "Saturn in Libra"
+  },
+  {
+    "id": 53,
+    "name": "Four of Swords",
+    "number": 4,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Four",
+    "keywords": ["rest", "recovery", "pause", "contemplation", "sanctuary"],
+    "upright": {
+      "meaning": "The battle is paused, and rest is the assignment. The Four of Swords is recovery, quiet contemplation, and the wisdom of withdrawing long enough to heal. Rest is not retreat from life; it is how you return to it.",
+      "love": "A needed pause or quiet space in a relationship. Rest together without forcing conversation.",
+      "career": "A break, sabbatical, or recovery period. Step back before you make a permanent decision from exhaustion.",
+      "finance": "A financial pause. Stop making moves for a moment and let the picture settle."
+    },
+    "reversed": {
+      "meaning": "Rest is being refused, or it has turned into avoidance. The body and mind are asking for a break you keep denying.",
+      "love": "Emotional withdrawal that has lasted too long or restlessness that prevents repair. Re-engage gently.",
+      "career": "Burnout, insomnia, or a comeback after a forced pause. Ease back in.",
+      "finance": "Anxiety-driven action or refusing to look at the accounts. Schedule the review."
+    },
+    "element": "Air",
+    "astrological": "Jupiter in Libra"
+  },
+  {
+    "id": 54,
+    "name": "Five of Swords",
+    "number": 5,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Five",
+    "keywords": ["conflict", "defeat", "hollow victory", "tension", "reconciliation"],
+    "upright": {
+      "meaning": "A conflict has been won at a cost. The Five of Swords is the hollow victory, the cutting remark, and the aftermath of a fight that left everyone smaller. Winning is not the same as being right.",
+      "love": "A fight that damages more than it resolves or a partner who must win every argument. Choose the relationship over the point.",
+      "career": "Office conflict, a toxic win, or a colleague who plays dirty. Protect your integrity.",
+      "finance": "A dispute over money or a deal that costs more than it returns. Count the full price."
+    },
+    "reversed": {
+      "meaning": "The fight ends. Apology, reconciliation, or the decision to stop pouring energy into a battle that cannot be won cleanly.",
+      "love": "Making amends or walking away from a destructive pattern. Repair requires humility from both sides.",
+      "career": "A workplace conflict cools or you choose to disengage. Let the dust settle.",
+      "finance": "A financial dispute resolves or you stop chasing a bad outcome. Cut the argument short."
+    },
+    "element": "Air",
+    "astrological": "Venus in Aquarius"
+  },
+  {
+    "id": 55,
+    "name": "Six of Swords",
+    "number": 6,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Six",
+    "keywords": ["transition", "moving on", "travel", "healing", "calmer waters"],
+    "upright": {
+      "meaning": "You are moving toward calmer water, even if the boat still feels crowded. The Six of Swords is transition, travel, and the quiet relief of leaving a difficult chapter behind. The sorrow travels with you for a while; the direction is still forward.",
+      "love": "Moving past a difficult phase or leaving a painful dynamic. Distance can bring perspective.",
+      "career": "A transfer, new role, or departure from a stressful environment. The next place is steadier.",
+      "finance": "A financial transition or a more manageable plan. Progress may feel slow but it is real."
+    },
+    "reversed": {
+      "meaning": "You are stuck in the crossing. Unresolved baggage, resistance to change, or a return to a situation you meant to leave.",
+      "love": "Old patterns follow you into a new chapter. The change of scene is not enough without the inner work.",
+      "career": "A move is blocked or you keep circling back to the same workplace problem. Name what you are carrying.",
+      "finance": "A financial transition stalls. Deal with the old obligation before starting the new plan."
+    },
+    "element": "Air",
+    "astrological": "Mercury in Aquarius"
+  },
+  {
+    "id": 56,
+    "name": "Seven of Swords",
+    "number": 7,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Seven",
+    "keywords": ["strategy", "deception", "stealth", "evasion", "conscience"],
+    "upright": {
+      "meaning": "Something is being taken, hidden, or handled indirectly. The Seven of Swords is strategy, stealth, and the temptation to get away with a shortcut. Ask whether cleverness is serving you or becoming a habit of avoidance.",
+      "love": "Secrecy, avoidance, or a partner who is not telling the whole story. Trust needs transparency.",
+      "career": "Office politics, a hidden agenda, or a strategy that cuts corners. Protect your work and your name.",
+      "finance": "A hidden fee, a risky shortcut, or someone taking advantage. Check the details."
+    },
+    "reversed": {
+      "meaning": "The truth comes out or the conscience returns. A deception is exposed, an apology is made, or you decide to stop hiding.",
+      "love": "A secret surfaces and the relationship must deal with it. Honesty is the only way forward.",
+      "career": "A workplace scheme is uncovered or you choose the transparent route. Repair your credibility.",
+      "finance": "A financial deception is revealed or you come clean. Get the facts in writing."
+    },
+    "element": "Air",
+    "astrological": "Moon in Aquarius"
+  },
+  {
+    "id": 57,
+    "name": "Eight of Swords",
+    "number": 8,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Eight",
+    "keywords": ["restriction", "powerlessness", "trapped", "self-limiting beliefs", "perspective"],
+    "upright": {
+      "meaning": "You feel trapped, but the bindings may be looser than they appear. The Eight of Swords is restriction created by fear, overthinking, or a story you have accepted as fact. The way out begins with questioning the story.",
+      "love": "Feeling stuck in a relationship pattern or unable to speak your truth. You have more choice than the fear suggests.",
+      "career": "A role that feels like a cage or a belief that you cannot leave. Look for the exit you have stopped seeing.",
+      "finance": "Financial anxiety that narrows your options. Get support and make one small move."
+    },
+    "reversed": {
+      "meaning": "The blindfold slips. A new perspective, release from fear, or the first real step out of a limiting situation.",
+      "love": "Breaking free from a pattern or finding the words you thought you could not say.",
+      "career": "New options appear or you reclaim agency at work. Walk toward the open door.",
+      "finance": "Debt anxiety begins to loosen. A plan replaces paralysis."
+    },
+    "element": "Air",
+    "astrological": "Jupiter in Gemini"
+  },
+  {
+    "id": 58,
+    "name": "Nine of Swords",
+    "number": 9,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Nine",
+    "keywords": ["anxiety", "worry", "overthinking", "nightmares", "fear"],
+    "upright": {
+      "meaning": "The mind is turning fear into fact. The Nine of Swords is anxiety, sleeplessness, and the cruel replay of worst-case scenarios. The worry is real, but it is not a prediction.",
+      "love": "Fear of being hurt or overanalyzing a partner's every signal. Check the story against the evidence.",
+      "career": "Work stress, imposter feelings, or dread about a conversation. Name the fear and shrink it to size.",
+      "finance": "Money anxiety that runs ahead of the facts. Write down the actual numbers."
+    },
+    "reversed": {
+      "meaning": "The grip of anxiety begins to loosen. Hope, recovery, and the decision to stop rehearsing disaster.",
+      "love": "Releasing fear and allowing trust to return. Share the worry instead of carrying it alone.",
+      "career": "Stress eases or you finally ask for help. The nightmare is losing its authority.",
+      "finance": "Financial fear recedes as you face the facts. Keep the support around you."
+    },
+    "element": "Air",
+    "astrological": "Mars in Gemini"
+  },
+  {
+    "id": 59,
+    "name": "Ten of Swords",
+    "number": 10,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Ten",
+    "keywords": ["ending", "rock bottom", "completion", "release", "recovery"],
+    "upright": {
+      "meaning": "The worst has happened, and that is also the end of the waiting. The Ten of Swords is a painful completion, a final betrayal, or the moment a cycle cannot continue. Dawn is already on the horizon.",
+      "love": "A relationship cycle ends decisively. Grieve it fully; do not keep reopening the wound.",
+      "career": "A role loss, project failure, or professional ending. The ending clears space you could not create yourself.",
+      "finance": "A financial low point or a loss that forces honesty. Start again from what is real."
+    },
+    "reversed": {
+      "meaning": "The ending is resisted, or recovery is beginning. Survival is the first truth; rebuilding comes next.",
+      "love": "Refusing to accept a finished chapter or slowly healing from one. Choose the direction that lets you live.",
+      "career": "A setback is survived and recovery starts. Do not let the failure become your identity.",
+      "finance": "The financial bottom holds and recovery starts. Take the smallest stable step."
+    },
+    "element": "Air",
+    "astrological": "Sun in Gemini"
+  },
+  {
+    "id": 60,
+    "name": "Page of Swords",
+    "number": 11,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Page",
+    "keywords": ["curiosity", "vigilance", "ideas", "communication", "truth"],
+    "upright": {
+      "meaning": "A quick, watchful mind is waking up. The Page of Swords is curiosity, new information, and the impulse to ask why. Stay alert, but do not mistake cleverness for wisdom.",
+      "love": "Honest conversation or a curious new connection. Ask questions before filling in the blanks.",
+      "career": "Research, study, or a message that sharpens your plan. Verify the source.",
+      "finance": "Learning the details of a financial matter. Ask the question you have been avoiding."
+    },
+    "reversed": {
+      "meaning": "Information is being scattered or used carelessly. Gossip, hasty conclusions, or words that outrun the facts.",
+      "love": "Misunderstandings or spying disguised as curiosity. Talk directly instead of investigating.",
+      "career": "A rumor, a careless email, or a plan built on bad information. Slow down and confirm.",
+      "finance": "A financial promise that does not check out. Do not act on a tip alone."
+    },
+    "element": "Air",
+    "astrological": "Earth of Air"
+  },
+  {
+    "id": 61,
+    "name": "Knight of Swords",
+    "number": 12,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Knight",
+    "keywords": ["action", "ambition", "directness", "speed", "assertiveness"],
+    "upright": {
+      "meaning": "The Knight of Swords charges at the problem with the full force of his mind. He is fast, direct, and brave, though not always tactful. Clarity and courage are useful; a helmet is also useful.",
+      "love": "Direct pursuit or a fast-moving conversation. Honesty is attractive, but timing matters.",
+      "career": "A decisive push, a debate, or a project that needs momentum. Move quickly and communicate clearly.",
+      "finance": "A fast financial decision or a direct negotiation. Set your limit before you enter."
+    },
+    "reversed": {
+      "meaning": "Speed becomes aggression, or the charge loses direction. Haste, burnout, and words used as weapons.",
+      "love": "Harsh words, pressure, or a partner who mistakes intensity for intimacy. Slow the exchange down.",
+      "career": "Reckless decisions, conflict, or a plan that collapses under scrutiny. Recheck the details.",
+      "finance": "An impulsive financial move or a high-pressure offer. Step away before deciding."
+    },
+    "element": "Air",
+    "astrological": "Fire of Air"
+  },
+  {
+    "id": 62,
+    "name": "Queen of Swords",
+    "number": 13,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "Queen",
+    "keywords": ["clarity", "independence", "boundaries", "honesty", "discernment"],
+    "upright": {
+      "meaning": "The Queen of Swords sees clearly and speaks precisely. She is independent, perceptive, and unwilling to pretend. Her honesty can feel cool, but it comes from hard-won discernment.",
+      "love": "A relationship built on honesty and respect for independence. Say what you mean and mean what you say.",
+      "career": "Clear judgment, fair boundaries, and a professional who will not be played. Trust your analysis.",
+      "finance": "A no-nonsense financial review. Cut what does not serve the plan."
+    },
+    "reversed": {
+      "meaning": "Clarity turns cold. Bitterness, harsh judgment, or using truth as a weapon to keep people at a distance.",
+      "love": "Critical words, emotional walls, or a partner who feels constantly evaluated. Warmth is not weakness.",
+      "career": "A toxic critic or a decision made from resentment. Check the motive behind the standard.",
+      "finance": "Overly rigid money rules or punishment-based budgeting. Aim for sustainable discipline."
+    },
+    "element": "Air",
+    "astrological": "Water of Air"
+  },
+  {
+    "id": 63,
+    "name": "King of Swords",
+    "number": 14,
+    "arcana": "Minor",
+    "suit": "Swords",
+    "rank": "King",
+    "keywords": ["authority", "logic", "truth", "ethics", "leadership"],
+    "upright": {
+      "meaning": "The King of Swords rules with reason, ethics, and a commitment to truth. He is a fair judge and a formidable strategist, able to separate principle from personal feeling. Good leadership here is clear, not cruel.",
+      "love": "A partner who values honesty and direct communication. Emotional maturity looks like consistency, not speeches.",
+      "career": "Intellectual leadership, law, strategy, or a fair-minded authority figure. Make the principled choice.",
+      "finance": "A disciplined, evidence-based financial approach. Follow the plan you can defend."
+    },
+    "reversed": {
+      "meaning": "Reason is being used to dominate. Tyranny, manipulation, or an authority figure who confuses their opinion with the truth.",
+      "love": "Cold control, endless debate, or a partner who must always be right. Demand emotional as well as intellectual honesty.",
+      "career": "A boss who abuses logic or a decision made without ethics. Protect yourself and your record.",
+      "finance": "A financial decision driven by ego or control. Get an independent review."
+    },
+    "element": "Air",
+    "astrological": "Air of Air"
+  }
+]

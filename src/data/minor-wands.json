@@ -1,0 +1,324 @@
+[
+  {
+    "id": 22,
+    "name": "Ace of Wands",
+    "number": 1,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Ace",
+    "keywords": ["inspiration", "spark", "will", "potential", "initiative"],
+    "upright": {
+      "meaning": "A sudden spark of inspiration, a new venture, or a creative impulse you cannot ignore. The Ace of Wands is raw potential handed to you and asks for action, not hesitation. Say yes to the idea that keeps returning.",
+      "love": "A new attraction with real heat behind it. Someone awakens your enthusiasm; let curiosity lead before you demand certainty.",
+      "career": "A fresh project, role, or creative direction is opening. Act while your energy is high and protect the idea from early doubt.",
+      "finance": "A promising new income stream or investment idea. Start small, test it, and avoid burning your whole budget on the first spark."
+    },
+    "reversed": {
+      "meaning": "The spark is there, but something is blocking it: false starts, low energy, or a project begun without a plan. Reconnect with what genuinely excites you instead of forcing momentum.",
+      "love": "Attraction that fizzles or a connection you keep postponing. Ask whether the hesitation is protection or fear.",
+      "career": "Delays, creative block, or a venture that lost its early fire. Return to the reason you began.",
+      "finance": "A false start or an investment made on impulse. Pause before putting money behind an unproven idea."
+    },
+    "element": "Fire",
+    "astrological": "Root of Fire"
+  },
+  {
+    "id": 23,
+    "name": "Two of Wands",
+    "number": 2,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Two",
+    "keywords": ["planning", "vision", "decision", "discovery", "ambition"],
+    "upright": {
+      "meaning": "You stand at a threshold with a wider view than before. This is the card of planning, choosing a direction, and deciding what you are willing to leave behind to reach it. The world is larger than your current room.",
+      "love": "A decision about where a relationship is going. Honest conversation about the future beats quietly hoping it will resolve itself.",
+      "career": "A strategic moment: map the next move, research your options, and back one direction with real commitment.",
+      "finance": "Long-range planning pays off. Compare possibilities before committing, then act rather than endlessly researching."
+    },
+    "reversed": {
+      "meaning": "Fear of the unknown keeps you in familiar territory. Plans stay on paper, or you try to keep every option open and end up choosing nothing.",
+      "love": "Avoiding a necessary conversation about commitment. The relationship cannot grow while the future stays unspoken.",
+      "career": "Playing it too safe or hesitating until an opportunity passes. A decision is required, even an imperfect one.",
+      "finance": "Poor planning or fear-driven inertia. A budget and a first step beat another month of worry."
+    },
+    "element": "Fire",
+    "astrological": "Mars in Aries"
+  },
+  {
+    "id": 24,
+    "name": "Three of Wands",
+    "number": 3,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Three",
+    "keywords": ["expansion", "foresight", "progress", "opportunity", "horizon"],
+    "upright": {
+      "meaning": "Your efforts are beginning to travel beyond you. The Three of Wands is expansion, overseas connections, and the confident wait for results already set in motion. Keep looking outward; the horizon is part of the plan.",
+      "love": "A relationship widening into something more serious or long-distance. Growth comes from giving each other room.",
+      "career": "Progress, new markets, or recognition beyond your immediate circle. Your reputation is starting to work for you.",
+      "finance": "Early investments begin to show returns. Think in terms of growth over the next season, not the next week."
+    },
+    "reversed": {
+      "meaning": "Plans are delayed, or you are looking so far ahead that you neglect what is already in front of you. Expectation without follow-through leaves the ships stranded.",
+      "love": "Distance, mismatched timelines, or waiting for a partner to meet you halfway. Clarify what is actually being built.",
+      "career": "A launch stalls or expansion is blocked. Fix the foundation before adding another ambition.",
+      "finance": "Returns arrive later than expected. Recheck assumptions instead of chasing a bigger bet."
+    },
+    "element": "Fire",
+    "astrological": "Sun in Aries"
+  },
+  {
+    "id": 25,
+    "name": "Four of Wands",
+    "number": 4,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Four",
+    "keywords": ["celebration", "home", "harmony", "community", "milestone"],
+    "upright": {
+      "meaning": "A milestone worth celebrating: a homecoming, a commitment, a project that finally has a stable roof over it. The Four of Wands is the joy of belonging and the relief of a foundation that holds.",
+      "love": "Commitment, living together, engagement, or a relationship that feels like home. Let yourself enjoy what you have built.",
+      "career": "Team success, a launch, or a workplace you are proud of. Mark the achievement before rushing to the next thing.",
+      "finance": "Stability and security at home. A good moment to invest in the place and people that ground you."
+    },
+    "reversed": {
+      "meaning": "A celebration is delayed, or the sense of home feels unstable. The foundation needs attention before the party can continue.",
+      "love": "Family tension, cold feet, or a commitment that feels rushed. Address the cracks honestly.",
+      "career": "Team friction or a milestone that lands flat. Rebuild trust before chasing the next win.",
+      "finance": "Household instability or unexpected home costs. Protect the basics first."
+    },
+    "element": "Fire",
+    "astrological": "Venus in Aries"
+  },
+  {
+    "id": 26,
+    "name": "Five of Wands",
+    "number": 5,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Five",
+    "keywords": ["conflict", "competition", "tension", "testing", "rivalry"],
+    "upright": {
+      "meaning": "Friction, rivalry, and competing voices. The Five of Wands is not usually a disaster; it is the messy energy of people testing ideas and boundaries. Stay in the arena without turning every disagreement into a war.",
+      "love": "Bickering, jealousy, or a power struggle. The heat can be healthy if you argue the issue rather than the person.",
+      "career": "Competition, office politics, or a team pulling in different directions. Clarify roles and keep your eye on the shared goal.",
+      "finance": "Competing priorities or a negotiation with pushback. Hold your position calmly and be ready to compromise on details."
+    },
+    "reversed": {
+      "meaning": "Conflict is being avoided, or it has turned inward. Unspoken tension can be just as exhausting as an open fight.",
+      "love": "Sweeping problems under the rug or letting resentment build. Say the difficult thing kindly.",
+      "career": "A conflict resolves, or you withdraw from a fight that no longer serves you. Choose your battles deliberately.",
+      "finance": "Avoiding a necessary money conversation. Delay only makes the eventual negotiation harder."
+    },
+    "element": "Fire",
+    "astrological": "Saturn in Leo"
+  },
+  {
+    "id": 27,
+    "name": "Six of Wands",
+    "number": 6,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Six",
+    "keywords": ["victory", "recognition", "confidence", "success", "leadership"],
+    "upright": {
+      "meaning": "Recognition arrives. The Six of Wands is the public victory after private effort: applause, a promotion, or the quiet satisfaction of being seen. Accept the credit without shrinking from it.",
+      "love": "A relationship you are proud of, or a moment where you feel chosen. Let yourself be celebrated.",
+      "career": "Praise, promotion, or a successful launch. Your visibility is rising; use it with grace.",
+      "finance": "A financial win or a goal reached. Bank part of the victory before lifestyle costs expand."
+    },
+    "reversed": {
+      "meaning": "Recognition is missing, or success comes with an inflated ego. The crowd is not always a reliable mirror.",
+      "love": "Feeling unappreciated or competing for attention. Ask for the acknowledgment you need directly.",
+      "career": "Credit goes elsewhere or a win feels hollow. Keep a clear record of your work.",
+      "finance": "A reward is delayed, or you overspend celebrating. Keep the win in perspective."
+    },
+    "element": "Fire",
+    "astrological": "Jupiter in Leo"
+  },
+  {
+    "id": 28,
+    "name": "Seven of Wands",
+    "number": 7,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Seven",
+    "keywords": ["defense", "perseverance", "boundaries", "courage", "resolve"],
+    "upright": {
+      "meaning": "You are holding ground you have earned. The Seven of Wands is the courage to defend your position, your standards, or your people when pressure comes from above. Stand firm without becoming rigid.",
+      "love": "Defending the relationship against outside opinions or protecting your own needs. Boundaries are an act of care.",
+      "career": "You may need to fight for your idea, your role, or your team. Prepare your case and stay measured.",
+      "finance": "Protect your savings and your terms. Not every offer deserves access to what you have built."
+    },
+    "reversed": {
+      "meaning": "The pressure feels relentless, or you have stopped believing you can hold the line. Burnout is not the same as defeat, but it does require rest.",
+      "love": "Feeling constantly on the defensive or giving up your standards to keep the peace. Reassess what you are protecting.",
+      "career": "Overwhelmed by opposition or ready to surrender a fight worth winning. Get support before you quit.",
+      "finance": "Financial pressure erodes your boundaries. Ask for help and avoid decisions made from panic."
+    },
+    "element": "Fire",
+    "astrological": "Mars in Leo"
+  },
+  {
+    "id": 29,
+    "name": "Eight of Wands",
+    "number": 8,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Eight",
+    "keywords": ["speed", "movement", "news", "momentum", "action"],
+    "upright": {
+      "meaning": "Things move quickly now. The Eight of Wands brings news, travel, and a welcome acceleration after a stalled period. Stay light on your feet and respond while the door is open.",
+      "love": "A fast-moving connection, an important message, or long-distance news. Do not overthink the pace; be honest about what you want.",
+      "career": "Projects gain momentum and messages arrive. Clear your calendar for the opportunities that are suddenly moving.",
+      "finance": "Money matters speed up: payments, offers, or paperwork. Read the fine print even when you are in a hurry."
+    },
+    "reversed": {
+      "meaning": "The pace drops or communication gets crossed. Delays here are a signal to check your plans, not to force the timeline.",
+      "love": "Mixed signals, missed messages, or a relationship on pause. Slow down and confirm what was actually said.",
+      "career": "A launch is delayed or priorities keep shifting. Reconfirm deadlines before promising results.",
+      "finance": "Paperwork stalls or a payment is late. Follow up in writing."
+    },
+    "element": "Fire",
+    "astrological": "Mercury in Sagittarius"
+  },
+  {
+    "id": 30,
+    "name": "Nine of Wands",
+    "number": 9,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Nine",
+    "keywords": ["resilience", "persistence", "boundaries", "weariness", "guardedness"],
+    "upright": {
+      "meaning": "You are tired but still standing. The Nine of Wands honors the resilience that comes after repeated tests. One more push may be needed, but so is a realistic check on how much you have left.",
+      "love": "Past hurt makes it hard to trust fully. A patient partner can meet you there, but the wall cannot stay up forever.",
+      "career": "You are close to the finish line after a long haul. Protect your energy and do not let fatigue make the final decision.",
+      "finance": "You have survived a difficult stretch. Keep the discipline that got you here, without becoming fearful of every expense."
+    },
+    "reversed": {
+      "meaning": "The guard has become a cage. Defensiveness, paranoia, or exhaustion is keeping help and good things out.",
+      "love": "Pushing people away before they can hurt you. Old wounds are steering present choices.",
+      "career": "Burnout or giving up too close to the end. Take the rest you need, then decide from a steadier place.",
+      "finance": "Fear-based hoarding or reckless release after deprivation. Build a sustainable middle ground."
+    },
+    "element": "Fire",
+    "astrological": "Moon in Sagittarius"
+  },
+  {
+    "id": 31,
+    "name": "Ten of Wands",
+    "number": 10,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Ten",
+    "keywords": ["burden", "responsibility", "overload", "commitment", "completion"],
+    "upright": {
+      "meaning": "You are carrying more than one person should. The Ten of Wands is the weight of responsibility, ambition, and promises made when energy felt endless. The goal is close, but so is the limit.",
+      "love": "A relationship weighed down by logistics, obligations, or carrying more than your share. Ask for a fairer distribution.",
+      "career": "Overwork, too many roles, or the final heavy stretch of a project. Delegation is not weakness.",
+      "finance": "Financial obligations feel heavy. Separate essential commitments from self-imposed pressure."
+    },
+    "reversed": {
+      "meaning": "The load is being set down, or it has become unbearable. Releasing, delegating, or admitting you cannot do it all is the lesson.",
+      "love": "A relationship either shares the weight or finally breaks under it. Honest renegotiation is overdue.",
+      "career": "Burnout forces a change in workload. Hand something back before it costs you everything.",
+      "finance": "Debt or overcommitment reaches a breaking point. A realistic plan beats another round of pushing through."
+    },
+    "element": "Fire",
+    "astrological": "Saturn in Sagittarius"
+  },
+  {
+    "id": 32,
+    "name": "Page of Wands",
+    "number": 11,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Page",
+    "keywords": ["curiosity", "enthusiasm", "discovery", "messenger", "adventure"],
+    "upright": {
+      "meaning": "A curious, restless spark of new interest. The Page of Wands is the beginner's energy that asks questions, explores, and is not afraid to look foolish. Follow the fascination before you demand expertise.",
+      "love": "A playful new connection or a fresh phase in an existing one. Curiosity is more attractive than performance.",
+      "career": "A new field, course, or message worth exploring. Say yes to the small opportunity that stretches you.",
+      "finance": "A small experiment or side venture. Learn before you invest heavily."
+    },
+    "reversed": {
+      "meaning": "Enthusiasm scatters into unfinished projects or impulsive detours. The spark is real, but it needs a container.",
+      "love": "Flirtation without follow-through or fear of being vulnerable. Decide whether you actually want to show up.",
+      "career": "Procrastination, missed messages, or jumping between ideas. Finish one small thing first.",
+      "finance": "An impulse purchase or a venture with no plan. Wait a week before committing."
+    },
+    "element": "Fire",
+    "astrological": "Earth of Fire"
+  },
+  {
+    "id": 33,
+    "name": "Knight of Wands",
+    "number": 12,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Knight",
+    "keywords": ["action", "passion", "adventure", "impulse", "boldness"],
+    "upright": {
+      "meaning": "The Knight of Wands charges forward with heat and conviction. He is exciting, bold, and sometimes too fast for his own good. Move with courage, but keep one hand on the reins.",
+      "love": "A passionate, adventurous connection with strong chemistry. Enjoy the heat without assuming it guarantees longevity.",
+      "career": "A bold move, new role, or risk worth taking. Act decisively and adapt as you go.",
+      "finance": "An energetic financial move or entrepreneurial push. Confidence is useful; a stop-loss is wiser."
+    },
+    "reversed": {
+      "meaning": "Haste, recklessness, or frustration when reality refuses to match the fantasy. The fire is burning the plan rather than powering it.",
+      "love": "Hot-and-cold behavior or a partner who promises more than they deliver. Watch actions, not speeches.",
+      "career": "Scattered effort, burnout, or a risky decision made in anger. Slow down before the next move.",
+      "finance": "Impulse spending or a reckless investment. Cool off before you commit."
+    },
+    "element": "Fire",
+    "astrological": "Fire of Fire"
+  },
+  {
+    "id": 34,
+    "name": "Queen of Wands",
+    "number": 13,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "Queen",
+    "keywords": ["confidence", "warmth", "determination", "magnetism", "independence"],
+    "upright": {
+      "meaning": "The Queen of Wands is self-possessed warmth: she knows her worth, delights in others, and does not shrink to make herself smaller. Confidence here is generous rather than performative.",
+      "love": "Magnetic attraction and emotional honesty. You can be devoted without losing your own light.",
+      "career": "Lead with charisma and clear conviction. Your presence is part of the skill set.",
+      "finance": "Confident stewardship of your resources. Spend on what genuinely supports your life."
+    },
+    "reversed": {
+      "meaning": "Insecurity masquerading as confidence, jealousy, or a fire turned inward. The Queen needs to tend her own flame, not prove it to everyone.",
+      "love": "Possessiveness, comparison, or fear of not being enough. Reassurance must come from within too.",
+      "career": "Workplace jealousy, demanding behavior, or self-doubt under a bold surface. Name the fear.",
+      "finance": "Status spending or anxiety about keeping up appearances. Spend for your life, not your image."
+    },
+    "element": "Fire",
+    "astrological": "Water of Fire"
+  },
+  {
+    "id": 35,
+    "name": "King of Wands",
+    "number": 14,
+    "arcana": "Minor",
+    "suit": "Wands",
+    "rank": "King",
+    "keywords": ["leadership", "vision", "charisma", "entrepreneurship", "boldness"],
+    "upright": {
+      "meaning": "The King of Wands is the visionary who can turn a compelling idea into a movement. He leads by conviction, takes calculated risks, and expects others to rise to the occasion. Vision needs a spine.",
+      "love": "A confident, direct partner who wants a relationship with purpose. Mutual respect matters more than constant intensity.",
+      "career": "Leadership, entrepreneurship, or a bold strategic move. Set the direction clearly and trust capable people.",
+      "finance": "A strong position to pursue a long-term venture. Back the vision with realistic milestones."
+    },
+    "reversed": {
+      "meaning": "Vision hardens into arrogance. The King reversed can be domineering, impulsive, or unwilling to listen to anyone who is not already a follower.",
+      "love": "Control disguised as confidence or a partner who cannot share the spotlight. Demand reciprocity.",
+      "career": "Poor leadership, reckless expansion, or a boss who confuses volume with wisdom. Protect your judgment.",
+      "finance": "Overconfidence or a grandiose financial plan. Get an outside review before committing."
+    },
+    "element": "Fire",
+    "astrological": "Air of Fire"
+  }
+]
