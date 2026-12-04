@@ -1,6 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { displayKeywords } from '../lib/reading'
+import { cardLine, displayKeywords } from '../lib/reading'
 import { ROLES, type TarotCard } from '../types'
 
 export function SpreadScene({
@@ -124,6 +124,7 @@ export function SpreadScene({
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: reduced ? 0.15 : 0.35 }}
             >
+              <p className="card-kind">{cardLine(focused)}</p>
               <h2 className="spread-name">{focused.name}</h2>
               <p className="keywords">
                 {displayKeywords(focused).map((word) => (

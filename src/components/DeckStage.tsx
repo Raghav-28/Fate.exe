@@ -1,6 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent } from 'react'
-import { displayKeywords } from '../lib/reading'
+import { cardLine, displayKeywords } from '../lib/reading'
 import {
   entrance,
   focusPlacement,
@@ -245,10 +245,17 @@ function MeaningCopy({
   isLast: boolean
   onContinue: () => void
 }) {
-  const keywords = displayKeywords(card)
+  const keywords = displayKeywords(card, card.keywords.length)
   const rest = card.upright.meaning.slice(card.upright.short.length).trim()
   const gap = reduced ? 0 : faster ? 0.07 : 0.13
+  const facets = [
+    { label: 'In love', text: card.upright.love },
+    { label: 'At work', text: card.upright.career },
+    { label: 'With money', text: card.upright.finance },
+  ].filter((facet): facet is { label: string; text: string } => Boolean(facet.text))
+  const meta = [card.element, card.astrological].filter(Boolean).join(' · ')
   const items = [
+    <p key="kind" className="card-kind">{cardLine(card)}</p>,
     <h1 key="name" className="card-name">{card.name}</h1>,
     <p key="words" className="keywords">
       {keywords.map((word) => (
@@ -257,10 +264,22 @@ function MeaningCopy({
     </p>,
     <p key="spoken" className="spoken">{card.upright.short}</p>,
     rest ? <p key="rest" className="meaning-body">{rest}</p> : null,
-    <p key="meta" className="correspondence">
-      <span className="sr-only">Correspondence. </span>
-      {card.element} · {card.astrological}
-    </p>,
+    facets.length > 0 ? (
+      <div key="facets" className="card-facets">
+        {facets.map((facet) => (
+          <div key={facet.label} className="card-facet">
+            <span>{facet.label}</span>
+            <p>{facet.text}</p>
+          </div>
+        ))}
+      </div>
+    ) : null,
+    meta ? (
+      <p key="meta" className="correspondence">
+        <span className="sr-only">Correspondence. </span>
+        {meta}
+      </p>
+    ) : null,
   ].filter(Boolean)
 
   return (
