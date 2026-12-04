@@ -264,6 +264,14 @@ img { max-width: 100%; }
   text-transform: uppercase;
 }
 
+.welcome-meta {
+  margin: -10px 0 0;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 9px;
+  color: rgba(243, 234, 216, 0.42);
+}
+
 .welcome-text {
   margin: 0;
   max-width: 28rem;
@@ -512,6 +520,59 @@ img { max-width: 100%; }
   text-transform: uppercase;
   font-size: 11px;
   color: rgba(243, 234, 216, 0.48);
+}
+
+.card-kind {
+  margin: 0;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 10px;
+  color: rgba(243, 234, 216, 0.52);
+}
+
+.card-facets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 46rem;
+  margin: 4px 0;
+  padding: 15px 0;
+  text-align: left;
+  border-top: 1px solid rgba(184, 149, 108, 0.18);
+  border-bottom: 1px solid rgba(184, 149, 108, 0.18);
+}
+
+.card-facet span {
+  display: block;
+  margin-bottom: 5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 9px;
+  color: var(--gold);
+}
+
+.card-facet p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.52;
+  color: rgba(243, 234, 216, 0.74);
+}
+
+@media (max-width: 640px) {
+  .card-facets {
+    grid-template-columns: 1fr;
+    gap: 11px;
+    padding: 12px 0;
+  }
+
+  .card-facet {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .card-facet span { margin-top: 2px; }
 }
 
 .spread-scene,
