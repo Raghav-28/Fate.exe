@@ -1,6 +1,9 @@
 export interface CardText {
   short: string
   meaning: string
+  love?: string
+  career?: string
+  finance?: string
 }
 
 export interface TarotCard {
@@ -9,6 +12,7 @@ export interface TarotCard {
   name: string
   arcana: 'major' | 'minor'
   suit: string | null
+  rank: string | null
   number: number
   image: string
   keywords: string[]

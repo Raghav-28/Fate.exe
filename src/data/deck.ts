@@ -1,9 +1,16 @@
 import major from './major-arcana.json'
+import cups from './minor-cups.json'
+import pentacles from './minor-pentacles.json'
+import swords from './minor-swords.json'
+import wands from './minor-wands.json'
 import { firstSentence } from '../lib/reading'
 import type { TarotCard } from '../types'
 
 interface RawFace {
   meaning: string
+  love?: string
+  career?: string
+  finance?: string
 }
 
 interface RawCard {
@@ -12,6 +19,7 @@ interface RawCard {
   number: number | string
   arcana: string
   suit?: string
+  rank?: string
   keywords: string[]
   upright: RawFace
   reversed: RawFace
@@ -44,13 +52,60 @@ const IMAGE_BY_ID: Record<number, string> = {
   21: '/cards/the-world.jpg',
 }
 
+const RANK_SLUG: Record<number, string> = {
+  1: 'ace',
+  2: '02',
+  3: '03',
+  4: '04',
+  5: '05',
+  6: '06',
+  7: '07',
+  8: '08',
+  9: '09',
+  10: '10',
+  11: 'page',
+  12: 'knight',
+  13: 'queen',
+  14: 'king',
+}
+
+export const DECK_SIZE = 78
 export const PROTOTYPE_SIZE = 22
+export const WALL_SIZE = 25
+
+const ALL_CARDS: RawCard[] = [
+  ...(major.cards as RawCard[]),
+  ...(wands as RawCard[]),
+  ...(cups as RawCard[]),
+  ...(swords as RawCard[]),
+  ...(pentacles as RawCard[]),
+].sort((a, b) => a.id - b.id)
 
 function slug(name: string): string {
   return name
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/(^-|-$)/g, '')
+}
+
+function minorImage(card: RawCard): string {
+  const suit = (card.suit ?? '').toLowerCase()
+  const rank = RANK_SLUG[Number(card.number)] ?? String(card.number)
+  return `/cards/${suit}-${rank}.jpg`
+}
+
+function imageFor(card: RawCard): string {
+  return IMAGE_BY_ID[card.id] ?? minorImage(card)
+}
+
+function face(raw: RawFace) {
+  return {
+    short: firstSentence(raw.meaning),
+    meaning: raw.meaning,
+    love: raw.love,
+    career: raw.career,
+    finance: raw.finance,
+  }
 }
 
 function normalize(card: RawCard): TarotCard {
@@ -60,24 +115,17 @@ function normalize(card: RawCard): TarotCard {
     name: card.name,
     arcana: card.arcana.toLowerCase() === 'major' ? 'major' : 'minor',
     suit: card.suit ?? null,
+    rank: card.rank ?? null,
     number: Number(card.number),
-    image: IMAGE_BY_ID[card.id],
+    image: imageFor(card),
     keywords: card.keywords,
-    upright: {
-      short: firstSentence(card.upright.meaning),
-      meaning: card.upright.meaning,
-    },
-    reversed: {
-      short: firstSentence(card.reversed.meaning),
-      meaning: card.reversed.meaning,
-    },
+    upright: face(card.upright),
+    reversed: face(card.reversed),
     element: card.element ?? null,
     astrological: card.astrological ?? null,
   }
 }
 
-export function createDeck(size = PROTOTYPE_SIZE): TarotCard[] {
-  return (major.cards as RawCard[])
-    .filter((card) => card.id < size && IMAGE_BY_ID[card.id])
-    .map(normalize)
+export function createDeck(size = DECK_SIZE): TarotCard[] {
+  return ALL_CARDS.slice(0, size).map(normalize)
 }
