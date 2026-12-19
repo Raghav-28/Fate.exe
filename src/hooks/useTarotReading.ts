@@ -3,6 +3,7 @@ import { createDeck, WALL_SIZE } from '../data/deck'
 import { extractPalette, FALLBACK_PALETTE } from '../lib/palette'
 import { weaveReading } from '../lib/reading'
 import { shuffle } from '../lib/shuffle'
+import { playSound, primeAudio } from '../lib/sound'
 import type { Palette, Scene, TarotCard } from '../types'
 
 // Each sitting draws a face-down spread from the full 78-card deck. Keeping the
@@ -67,7 +68,10 @@ export function useTarotReading() {
   }, [current])
 
   const begin = useCallback(() => {
-    setScene((value) => (value === 'welcome' ? 'awakening' : value))
+    if (sceneRef.current !== 'welcome') return
+    primeAudio()
+    playSound('click')
+    setScene('awakening')
   }, [])
 
   const deckReady = useCallback(() => {
@@ -77,12 +81,14 @@ export function useTarotReading() {
   const choose = useCallback((id: string) => {
     if (sceneRef.current !== 'selecting') return
     if (pickedRef.current.includes(id) || pickedRef.current.length >= 3) return
+    playSound('select')
     setActiveId(id)
     setScene('revealing')
   }, [])
 
   const showMeaning = useCallback(() => {
-    setScene((value) => (value === 'revealing' ? 'meaning' : value))
+    if (sceneRef.current !== 'revealing') return
+    setScene('meaning')
   }, [])
 
   const continueReading = useCallback(() => {
@@ -92,12 +98,21 @@ export function useTarotReading() {
     const next = pickedRef.current.includes(id) ? pickedRef.current : [...pickedRef.current, id]
     setPickedIds(next)
     setActiveId(null)
-    setScene(next.length >= 3 ? 'spread' : 'selecting')
+    playSound('click')
+    if (next.length >= 3) {
+      setScene('spread')
+      return
+    }
+    setScene('selecting')
   }, [])
 
-  const openSummary = useCallback(() => setScene('summary'), [])
+  const openSummary = useCallback(() => {
+    playSound('click')
+    setScene('summary')
+  }, [])
 
   const openFarewell = useCallback(() => {
+    playSound('click')
     setPalette(FALLBACK_PALETTE)
     setScene('farewell')
   }, [])

@@ -8,6 +8,7 @@ import {
   orbitPoint,
   type Slot,
 } from '../lib/layout'
+import { playSound } from '../lib/sound'
 import type { Scene, TarotCard } from '../types'
 
 interface Intro {
@@ -86,6 +87,7 @@ export function DeckStage({
     const stagger = reduced ? 0 : Math.min(0.07, 0.84 / Math.max(1, cards.length - 1))
     const lastDelay = (cards.length - 1) * stagger
     const duration = reduced ? 0.4 : 2.25
+    playSound('shuffle')
     const timer = window.setTimeout(() => {
       setEntered(true)
       setSettling(!reduced)
@@ -106,7 +108,10 @@ export function DeckStage({
     const faster = pickedCount > 0
     const travel = reduced ? 60 : faster ? 560 : 880
     const turn = reduced ? 80 : faster ? 520 : 800
-    const turnTimer = window.setTimeout(() => setPhase('turn'), travel)
+    const turnTimer = window.setTimeout(() => {
+      setPhase('turn')
+      playSound('flip')
+    }, travel)
     const shownTimer = window.setTimeout(() => {
       setPhase('shown')
       onMeaningRef.current()
