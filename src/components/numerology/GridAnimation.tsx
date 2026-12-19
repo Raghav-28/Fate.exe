@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import { calculateBhagyank } from '../../features/numerology/utils/calculateBhagyank'
 import { calculateMulank } from '../../features/numerology/utils/calculateMulank'
 import { extractDateDigits } from '../../features/numerology/utils/extractDateDigits'
+import { playSound } from '../../lib/sound'
 import type { BirthDateParts, LoShuGridResult } from '../../features/numerology/utils/types'
 
 interface Token {
@@ -46,6 +47,7 @@ export function GridAnimation({
   const tokens = useMemo(() => buildTokens(parts, grid), [parts, grid])
   const placeable = useMemo(() => tokens.filter((t) => t.digit !== 0), [tokens])
   const [placed, setPlaced] = useState(reduced ? placeable.length : 0)
+  const prevPlaced = useRef(placed)
 
   useEffect(() => {
     if (reduced) {
@@ -58,6 +60,14 @@ export function GridAnimation({
     )
     return () => timers.forEach(window.clearTimeout)
   }, [placeable, reduced])
+
+  useEffect(() => {
+    if (placed > prevPlaced.current) {
+      playSound('place')
+      if (placed === placeable.length) playSound('complete')
+    }
+    prevPlaced.current = placed
+  }, [placed, placeable.length])
 
   const placedTokens = placeable.slice(0, placed)
   const activeToken = placeable[placed]

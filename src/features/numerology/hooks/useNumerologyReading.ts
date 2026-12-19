@@ -4,6 +4,7 @@ import { calculateMulank } from '../utils/calculateMulank'
 import { buildLoShuGrid } from '../utils/buildLoShuGrid'
 import { generateNumerologyReading } from '../utils/generateNumerologyReading'
 import { parseBirthDate } from '../utils/validateBirthDate'
+import { playSound, primeAudio } from '../../../lib/sound'
 import type { BirthDateParts, LoShuGridResult, NumerologyConvention } from '../utils/types'
 
 export type NumerologyScene =
@@ -35,7 +36,11 @@ export function useNumerologyReading() {
     [grid, mulank, bhagyank],
   )
 
-  const start = useCallback(() => setScene('dob'), [])
+  const start = useCallback(() => {
+    primeAudio()
+    playSound('click')
+    setScene('dob')
+  }, [])
   const backToIntro = useCallback(() => {
     setDobError(undefined)
     setScene('intro')
@@ -47,17 +52,37 @@ export function useNumerologyReading() {
       setDobError(result.error)
       return
     }
+    primeAudio()
+    playSound('number')
     setDobError(undefined)
     setParts(result.parts)
     setScene('reveal')
   }, [dobInput])
 
-  const toGrid = useCallback(() => setScene('grid'), [])
-  const toOverview = useCallback(() => setScene('overview'), [])
-  const toInsights = useCallback(() => setScene('insights'), [])
-  const toDetailed = useCallback(() => setScene('detailed'), [])
-  const toShare = useCallback(() => setScene('share'), [])
-  const toFarewell = useCallback(() => setScene('farewell'), [])
+  const toGrid = useCallback(() => {
+    playSound('shuffle')
+    setScene('grid')
+  }, [])
+  const toOverview = useCallback(() => {
+    playSound('reveal')
+    setScene('overview')
+  }, [])
+  const toInsights = useCallback(() => {
+    playSound('reveal')
+    setScene('insights')
+  }, [])
+  const toDetailed = useCallback(() => {
+    playSound('flip')
+    setScene('detailed')
+  }, [])
+  const toShare = useCallback(() => {
+    playSound('flip')
+    setScene('share')
+  }, [])
+  const toFarewell = useCallback(() => {
+    playSound('complete')
+    setScene('farewell')
+  }, [])
 
   const restart = useCallback(() => {
     setScene('intro')
