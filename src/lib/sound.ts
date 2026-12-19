@@ -23,10 +23,10 @@ const SOURCES: Record<SoundName, string> = {
 
 const VOLUMES: Record<SoundName, number> = {
   begin: 0.28,
-  click: 0.32,
-  shuffle: 0.62,
+  click: 0.3,
+  shuffle: 0.4,
   select: 0.24,
-  flip: 0.48,
+  flip: 0.34,
   reveal: 0.2,
   number: 0.2,
   place: 0.16,
